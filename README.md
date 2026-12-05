@@ -32,7 +32,8 @@ npm test             # vitest
 - Ficha: trazado con inicio/fin, botón «Cómo llegar al inicio» (Google Maps) y descarga GPX
   (`/sendero/<id>/gpx`).
 - `/mapa`: todos los senderos coloreados por zona; los que exigen permiso, en discontinua.
-- Cartografía: topográfico del IGN por defecto y OpenStreetMap como alternativa. Si el IGN
+- Cartografía: «IGN Base» por defecto (bien alineado a cualquier escala), «Topográfico IGN»
+  (curvas de nivel; a escala de isla entera no coincide con los trazados) y OpenStreetMap. Si el IGN
   no responde, la app cambia sola a OpenStreetMap.
 
 ## Permisos y estado
