@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.vercel
+# El GeoJSON original pesa ~14 MB: no se versiona
+raw/*.geojson

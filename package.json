@@ -1,0 +1,36 @@
+{
+  "name": "senderostenerife",
+  "version": "0.1.0",
+  "description": "Consulta personal de los senderos de Tenerife (datos abiertos del Cabildo)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "datos": "tsx scripts/build-data.ts raw/itinerarios.csv"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lemartinster-lab/senderostenerife.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/lemartinster-lab/senderostenerife/issues"
+  },
+  "homepage": "https://github.com/lemartinster-lab/senderostenerife#readme",
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}

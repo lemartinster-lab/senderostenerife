@@ -1,0 +1,3990 @@
+{
+ "generado": "2026-12-05",
+ "fuente": "datos.tenerife.es (CC BY 4.0)",
+ "senderos": [
+  {
+   "id": "pnt-32",
+   "matricula": "PNT-32",
+   "nombre": "Abeque",
+   "modalidad": "Lineal",
+   "inicio": "Mirador de Sámara (PK 7,6 de la carretera TF-38)",
+   "fin": "Sendero nº 9 cerca de la zona de El Encerradero",
+   "distanciaKm": 2.42,
+   "alturaMin": 1932,
+   "alturaMax": 2070,
+   "desnivelPositivo": 163,
+   "desnivelNegativo": 37,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 65
+  },
+  {
+   "id": "accesible-agua-garcia",
+   "matricula": "",
+   "nombre": "Accesible Agua García",
+   "modalidad": "Lineal",
+   "inicio": "Centro de Información patrimonial de Agua García",
+   "fin": "Área descanso Bosque Agua García",
+   "distanciaKm": 0.21,
+   "alturaMin": 814,
+   "alturaMax": 831,
+   "desnivelPositivo": 19,
+   "desnivelNegativo": 8,
+   "municipios": [
+    "Tacoronte"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "accesible-alto-de-guamaso",
+   "matricula": "",
+   "nombre": "Accesible Alto de Guamaso",
+   "modalidad": "Lineal",
+   "inicio": "Km 42,3, TF-24",
+   "fin": "Km 42,3, TF-24",
+   "distanciaKm": 0.3,
+   "alturaMin": 2067,
+   "alturaMax": 2078,
+   "desnivelPositivo": 2,
+   "desnivelNegativo": 13,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "accesible-caramujo",
+   "matricula": "",
+   "nombre": "Accesible Caramujo",
+   "modalidad": "Lineal",
+   "inicio": "Mirador del Roque del Caramujo",
+   "fin": "Roque Caramujo",
+   "distanciaKm": 0.2,
+   "alturaMin": 2215,
+   "alturaMax": 2219,
+   "desnivelPositivo": 5,
+   "desnivelNegativo": 3,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "accesible-finca-los-pedregales",
+   "matricula": "",
+   "nombre": "Accesible Finca los Pedregales",
+   "modalidad": "Lineal",
+   "inicio": "",
+   "fin": "",
+   "distanciaKm": 0.05,
+   "alturaMin": 617,
+   "alturaMax": 620,
+   "desnivelPositivo": 3,
+   "desnivelNegativo": 0,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "accesible-jardin-botanico-circular",
+   "matricula": "",
+   "nombre": "Accesible Jardín Botánico Circular",
+   "modalidad": "Circular",
+   "inicio": "Centro Visitantes El Portillo",
+   "fin": "Centro Visitantes El Portillo",
+   "distanciaKm": 0.4,
+   "alturaMin": 2050,
+   "alturaMax": 2059,
+   "desnivelPositivo": 12,
+   "desnivelNegativo": 12,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "accesible-jardin-botanico-lineal",
+   "matricula": "",
+   "nombre": "Accesible Jardín Botánico Lineal",
+   "modalidad": "Lineal",
+   "inicio": "Centro Visitantes El Portillo",
+   "fin": "Mirador inicio PNT-01",
+   "distanciaKm": 0.3,
+   "alturaMin": 2055,
+   "alturaMax": 2064,
+   "desnivelPositivo": 11,
+   "desnivelNegativo": 2,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "accesible-monte-del-agua",
+   "matricula": "",
+   "nombre": "Accesible Monte del Agua",
+   "modalidad": "Lineal",
+   "inicio": "Calle Las Cruces, Los Silos",
+   "fin": "Mirador de Monte del Agua",
+   "distanciaKm": 0.81,
+   "alturaMin": 1006,
+   "alturaMax": 1042,
+   "desnivelPositivo": 89,
+   "desnivelNegativo": 107,
+   "municipios": [
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural de Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 35
+  },
+  {
+   "id": "accesible-roques-de-garcia",
+   "matricula": "",
+   "nombre": "Accesible Roques de García",
+   "modalidad": "Lineal",
+   "inicio": "La Ruleta, Pk 46,5 de la carretera TF-21",
+   "fin": "Sendero nº3 Roques de García",
+   "distanciaKm": 0.97,
+   "alturaMin": 2134,
+   "alturaMax": 2144,
+   "desnivelPositivo": 24,
+   "desnivelNegativo": 16,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "adaptado-pista-de-las-hiedras",
+   "matricula": "",
+   "nombre": "Adaptado Pista de las Hiedras",
+   "modalidad": "Lineal",
+   "inicio": "Cruce del Moquinal, Camino de El Batán (TF-143), kilómetro 0,4",
+   "fin": "Pista Las Hiedras",
+   "distanciaKm": 0.95,
+   "alturaMin": 831,
+   "alturaMax": 855,
+   "desnivelPositivo": 28,
+   "desnivelNegativo": 47,
+   "municipios": [
+    "La Laguna"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "pr-tf-71",
+   "matricula": "PR-TF 71",
+   "nombre": "Adeje – Área Recreativa Las Lajas (Camino de Teresme)",
+   "modalidad": "Lineal",
+   "inicio": "Casa Fuerte de Adeje, calle Concepción García Álvarez",
+   "fin": "Área Recreativa Las Lajas, Carretera La Orotava - Las Cañadas del Teide - Granadilla (TF-21), km 58,2",
+   "distanciaKm": 17.95,
+   "alturaMin": 303,
+   "alturaMax": 2110,
+   "desnivelPositivo": 2046,
+   "desnivelNegativo": 239,
+   "municipios": [
+    "Adeje"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal",
+    "Reserva Natural Especial del Barranco del Infierno"
+   ],
+   "zona": "Barranco del Infierno",
+   "tiempoEstimadoMin": 595
+  },
+  {
+   "id": "pr-tf-09",
+   "matricula": "PR-TF 09",
+   "nombre": "Afur - Las Carboneras",
+   "modalidad": "Lineal",
+   "inicio": "Las Carboneras/Taborno/Afur",
+   "fin": "Las Carboneras/Taborno/Afur",
+   "distanciaKm": 5.66,
+   "alturaMin": 205,
+   "alturaMax": 638,
+   "desnivelPositivo": 838,
+   "desnivelNegativo": 451,
+   "municipios": [
+    "La Laguna",
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 245
+  },
+  {
+   "id": "pr-tf-08",
+   "matricula": "PR-TF 08",
+   "nombre": "Afur - Taganana - Afur",
+   "modalidad": "Circular",
+   "inicio": "Taganana",
+   "fin": "Afur",
+   "distanciaKm": 14.31,
+   "alturaMin": 4,
+   "alturaMax": 861,
+   "desnivelPositivo": 1603,
+   "desnivelNegativo": 1605,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 575
+  },
+  {
+   "id": "pnt-15",
+   "matricula": "PNT-15",
+   "nombre": "Alto de Guajara",
+   "modalidad": "Lineal",
+   "inicio": "Degollada de Guajara",
+   "fin": "Degollada de Ucanca",
+   "distanciaKm": 3.38,
+   "alturaMin": 2378,
+   "alturaMax": 2681,
+   "desnivelPositivo": 370,
+   "desnivelNegativo": 337,
+   "municipios": [
+    "Granadilla de Abona",
+    "La Orotava",
+    "Vilaflor"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 130
+  },
+  {
+   "id": "pr-tf-83",
+   "matricula": "PR-TF 83",
+   "nombre": "Altos de Granadilla",
+   "modalidad": "Lineal",
+   "inicio": "Cruz de Tea",
+   "fin": "Los Escurriales",
+   "distanciaKm": 8.08,
+   "alturaMin": 894,
+   "alturaMax": 1863,
+   "desnivelPositivo": 1060,
+   "desnivelNegativo": 91,
+   "municipios": [
+    "Granadilla de Abona"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 285
+  },
+  {
+   "id": "gr-131",
+   "matricula": "GR-131",
+   "nombre": "Anaga - Chasna",
+   "modalidad": "Lineal",
+   "inicio": "La Esperanza (Plaza)",
+   "fin": "Arona (Plaza de Arona)",
+   "distanciaKm": 85.55,
+   "alturaMin": 627,
+   "alturaMax": 2418,
+   "desnivelPositivo": 5290,
+   "desnivelNegativo": 5566,
+   "municipios": [
+    "Adeje",
+    "Arona",
+    "El Rosario",
+    "El Sauzal",
+    "Granadilla de Abona",
+    "La Matanza de Acentejo",
+    "La Orotava",
+    "La Victoria de Acentejo",
+    "Los Realejos",
+    "Santa Úrsula",
+    "Tacoronte",
+    "Vilaflor"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Ifonche",
+    "Paisaje Protegido La Resbala",
+    "Paisaje Protegido Las Lagunetas",
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal",
+    "Reserva Natural Especial Barranco del Infierno"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 2495
+  },
+  {
+   "id": "gr-131-1",
+   "matricula": "GR-131.1",
+   "nombre": "Anaga - Chasna (Tramo de la Degollada de Guajara al Parador de las Cañadas)",
+   "modalidad": "Derivación",
+   "inicio": "Parador Nacional",
+   "fin": "Cruce de Siete Cañadas con Degollada de Guajara",
+   "distanciaKm": 3.58,
+   "alturaMin": 2127,
+   "alturaMax": 2212,
+   "desnivelPositivo": 124,
+   "desnivelNegativo": 89,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 80
+  },
+  {
+   "id": "pr-tf-86",
+   "matricula": "PR-TF 86",
+   "nombre": "Área recreativa El Contador - Parador Nacional",
+   "modalidad": "Lineal",
+   "inicio": "El Contador",
+   "fin": "Parador de Las Cañadas",
+   "distanciaKm": 15.83,
+   "alturaMin": 1236,
+   "alturaMax": 2520,
+   "desnivelPositivo": 1588,
+   "desnivelNegativo": 688,
+   "municipios": [
+    "Arico",
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional del Teide",
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 525
+  },
+  {
+   "id": "pr-tf-25",
+   "matricula": "PR-TF 25",
+   "nombre": "Área Recreativa Las Raíces - Área Recreativa Lomo de La Jara",
+   "modalidad": "Lineal",
+   "inicio": "Área recreativa Las Raíces",
+   "fin": "Área recreativa Lomo de La Jara",
+   "distanciaKm": 10.61,
+   "alturaMin": 898,
+   "alturaMax": 1416,
+   "desnivelPositivo": 657,
+   "desnivelNegativo": 729,
+   "municipios": [
+    "Candelaria",
+    "El Rosario",
+    "El Sauzal",
+    "La Matanza de Acentejo",
+    "Tacoronte"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido de Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 310
+  },
+  {
+   "id": "autoguiado-circular-finca-los-pedregales-por-el-area-recreativa-ruta-2",
+   "matricula": "",
+   "nombre": "Autoguiado Circular Finca los Pedregales por el Área Recreativa (Ruta 2)",
+   "modalidad": "Circular",
+   "inicio": "A.R. Los Pedregales",
+   "fin": "A.R. Los Pedregales",
+   "distanciaKm": 0.68,
+   "alturaMin": 594,
+   "alturaMax": 640,
+   "desnivelPositivo": 57,
+   "desnivelNegativo": 57,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 25
+  },
+  {
+   "id": "autoguiado-circular-finca-los-pedregales-por-las-casas-de-los-pedregales-ruta-1",
+   "matricula": "",
+   "nombre": "Autoguiado Circular Finca los Pedregales por las Casas de los Pedregales (Ruta 1)",
+   "modalidad": "Circular",
+   "inicio": "Centro de Información Turística del Parque Rural de Teno",
+   "fin": "Centro de Información Turística del Parque Rural de Teno",
+   "distanciaKm": 0.2,
+   "alturaMin": 527,
+   "alturaMax": 533,
+   "desnivelPositivo": 8,
+   "desnivelNegativo": 8,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "autoguiado-circular-teno-alto",
+   "matricula": "",
+   "nombre": "Autoguiado Circular Teno Alto",
+   "modalidad": "Circular",
+   "inicio": "",
+   "fin": "",
+   "distanciaKm": 2.77,
+   "alturaMin": 715,
+   "alturaMax": 772,
+   "desnivelPositivo": 91,
+   "desnivelNegativo": 91,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 60
+  },
+  {
+   "id": "pr-tf-53",
+   "matricula": "PR-TF 53",
+   "nombre": "Autoguiado Cuevas Negras",
+   "modalidad": "Lineal",
+   "inicio": "Erjos",
+   "fin": "Los Silos",
+   "distanciaKm": 5.28,
+   "alturaMin": 105,
+   "alturaMax": 1000,
+   "desnivelPositivo": 608,
+   "desnivelNegativo": 1501,
+   "municipios": [
+    "El Tanque",
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural de Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 285
+  },
+  {
+   "id": "autoguiado-erjos-monte-del-agua",
+   "matricula": "",
+   "nombre": "Autoguiado Erjos - Monte del Agua",
+   "modalidad": "Lineal",
+   "inicio": "Plaza Grande de Erjos, Avenida Simón Bolívar 1",
+   "fin": "Mirador Monte del Agua",
+   "distanciaKm": 1.32,
+   "alturaMin": 981,
+   "alturaMax": 1042,
+   "desnivelPositivo": 134,
+   "desnivelNegativo": 127,
+   "municipios": [
+    "El Tanque",
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural de Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 50
+  },
+  {
+   "id": "sl-tf-296-2",
+   "matricula": "SL-TF 296.2",
+   "nombre": "Barranco Chacorche",
+   "modalidad": "Derivación",
+   "inicio": "Plaza Dimas Coello (Igueste de Candelaria)",
+   "fin": "Galería de Chacorche",
+   "distanciaKm": 2.53,
+   "alturaMin": 249,
+   "alturaMax": 704,
+   "desnivelPositivo": 485,
+   "desnivelNegativo": 30,
+   "municipios": [
+    "Candelaria"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 115
+  },
+  {
+   "id": "pnt-41",
+   "matricula": "PNT-41",
+   "nombre": "Barranco de Erques",
+   "modalidad": "Lineal",
+   "inicio": "Museo etnográfico Juan Évora",
+   "fin": "Cauce del Barranco de Erques",
+   "distanciaKm": 1,
+   "alturaMin": 1910,
+   "alturaMax": 2048,
+   "desnivelPositivo": 13,
+   "desnivelNegativo": 145,
+   "municipios": [
+    "Adeje",
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 30
+  },
+  {
+   "id": "barranco-de-masca",
+   "matricula": "",
+   "nombre": "Barranco de Masca",
+   "modalidad": "Lineal",
+   "inicio": "Caserío de Masca",
+   "fin": "Playa de Masca",
+   "distanciaKm": 4.81,
+   "alturaMin": 2,
+   "alturaMax": 620,
+   "desnivelPositivo": 939,
+   "desnivelNegativo": 1557,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural de Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 330
+  },
+  {
+   "id": "barranco-del-infierno",
+   "matricula": "",
+   "nombre": "Barranco del Infierno",
+   "modalidad": "Lineal",
+   "inicio": "Adeje (final C/ de Los Molinos)",
+   "fin": "Cascada",
+   "distanciaKm": 3,
+   "alturaMin": 351,
+   "alturaMax": 613,
+   "desnivelPositivo": 522,
+   "desnivelNegativo": 322,
+   "municipios": [
+    "Adeje"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Barranco del Infierno"
+   ],
+   "zona": "Barranco del Infierno",
+   "tiempoEstimadoMin": 145
+  },
+  {
+   "id": "sl-tf-296-1",
+   "matricula": "SL-TF 296.1",
+   "nombre": "Barranco El Rincón",
+   "modalidad": "Derivación",
+   "inicio": "Araya",
+   "fin": "Las Cuevecitas",
+   "distanciaKm": 1.4,
+   "alturaMin": 392,
+   "alturaMax": 468,
+   "desnivelPositivo": 140,
+   "desnivelNegativo": 72,
+   "municipios": [
+    "Candelaria"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 45
+  },
+  {
+   "id": "pr-tf-06-3",
+   "matricula": "PR-TF 06.3",
+   "nombre": "Benijo - Cruz del Draguillo",
+   "modalidad": "Circular",
+   "inicio": "Benijo",
+   "fin": "Cruz de El Draguillo",
+   "distanciaKm": 2.19,
+   "alturaMin": 81,
+   "alturaMax": 482,
+   "desnivelPositivo": 517,
+   "desnivelNegativo": 142,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 120
+  },
+  {
+   "id": "pnt-35",
+   "matricula": "PNT-35",
+   "nombre": "Boca Chavao",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 18 en la Boca de Chavao",
+   "fin": "Límite del parque nacional, en la pista forestal de Iserse, junto a la Fuente de Chavao",
+   "distanciaKm": 0.73,
+   "alturaMin": 1963,
+   "alturaMax": 2078,
+   "desnivelPositivo": 7,
+   "desnivelNegativo": 122,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "pr-tf-71-1",
+   "matricula": "PR-TF 71.1",
+   "nombre": "Boca del Paso - La Quinta",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR TF 71, a la altura de Boca del Paso",
+   "fin": "Ermita de Santa Margarita, La Quinta, Adeje",
+   "distanciaKm": 1.7,
+   "alturaMin": 909,
+   "alturaMax": 951,
+   "desnivelPositivo": 87,
+   "desnivelNegativo": 109,
+   "municipios": [
+    "Adeje"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 45
+  },
+  {
+   "id": "pr-tf-70-1",
+   "matricula": "PR-TF 70.1",
+   "nombre": "Boca Tauce - El Jaral",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR-TF-70 Guía-Tágara-Boca Tauce",
+   "fin": "Caserío de El Jaral",
+   "distanciaKm": 7.04,
+   "alturaMin": 846,
+   "alturaMax": 2041,
+   "desnivelPositivo": 61,
+   "desnivelNegativo": 1253,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 210
+  },
+  {
+   "id": "pr-tf-70-2",
+   "matricula": "PR-TF 70.2",
+   "nombre": "Boca Tauce - Las Fuentes",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR-TF-70 Guía-Tágara-Boca Tauce",
+   "fin": "Sendero PR-TF-69 Chío-Vera de Erques",
+   "distanciaKm": 6.72,
+   "alturaMin": 992,
+   "alturaMax": 1975,
+   "desnivelPositivo": 47,
+   "desnivelNegativo": 1027,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 185
+  },
+  {
+   "id": "pr-tf-70-3",
+   "matricula": "PR-TF 70.3",
+   "nombre": "Boca Tauce - Refugio de Chasogo",
+   "modalidad": "Lineal",
+   "inicio": "Museo Etnográfico Juan Évora, Carretera de las Cañadas del Teide (TF-21), kilómetro 53,5",
+   "fin": "Casa de Chasogo, desde el sendero PR TF 70 (Guía - Tágara - Boca Tauce)",
+   "distanciaKm": 6.13,
+   "alturaMin": 1711,
+   "alturaMax": 2078,
+   "desnivelPositivo": 209,
+   "desnivelNegativo": 453,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 155
+  },
+  {
+   "id": "pr-tf-57",
+   "matricula": "PR-TF 57",
+   "nombre": "Callejón de Teno",
+   "modalidad": "Lineal",
+   "inicio": "Carretera Buenavista - TF-436",
+   "fin": "Teno Alto",
+   "distanciaKm": 3.87,
+   "alturaMin": 530,
+   "alturaMax": 830,
+   "desnivelPositivo": 453,
+   "desnivelNegativo": 212,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 140
+  },
+  {
+   "id": "pr-tf-35-4",
+   "matricula": "PR-TF 35.4",
+   "nombre": "Camino a Candelaria (Tramo Aguamansa - La Crucita)",
+   "modalidad": "Lineal",
+   "inicio": "Aguamansa, proximidades de las instalaciones del Cabildo de Tenerife (Pk 15,5 de la carretera TF-21).",
+   "fin": "La Crucita (PK 30 de la carretera TF-24).",
+   "distanciaKm": 4.52,
+   "alturaMin": 1078,
+   "alturaMax": 1988,
+   "desnivelPositivo": 983,
+   "desnivelNegativo": 75,
+   "municipios": [
+    "Arafo",
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 220
+  },
+  {
+   "id": "camino-a-candelaria-tramo-la-crucita-arafo",
+   "matricula": "",
+   "nombre": "Camino a Candelaria (Tramo La Crucita - Arafo)",
+   "modalidad": "Lineal",
+   "inicio": "La Crucita (PK 30 de la carretera TF-24).",
+   "fin": "Cumbres de Arafo",
+   "distanciaKm": 7.17,
+   "alturaMin": 509,
+   "alturaMax": 1970,
+   "desnivelPositivo": 23,
+   "desnivelNegativo": 1485,
+   "municipios": [
+    "Arafo"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Siete Lomas",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 220
+  },
+  {
+   "id": "pr-tf-83-2",
+   "matricula": "PR-TF 83.2",
+   "nombre": "Camino de La Corredera",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR-TF-83 (Camino Real Madre del Agua)",
+   "fin": "Sendero PR-TF-83.1 (Camino Los Cardos)",
+   "distanciaKm": 1.77,
+   "alturaMin": 1334,
+   "alturaMax": 1394,
+   "desnivelPositivo": 154,
+   "desnivelNegativo": 110,
+   "municipios": [
+    "Granadilla de Abona"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 60
+  },
+  {
+   "id": "sl-tf-71",
+   "matricula": "SL-TF 71",
+   "nombre": "Camino de la Virgen",
+   "modalidad": "Lineal",
+   "inicio": "",
+   "fin": "",
+   "distanciaKm": 2.08,
+   "alturaMin": 21,
+   "alturaMax": 131,
+   "desnivelPositivo": 118,
+   "desnivelNegativo": 10,
+   "municipios": [
+    "Adeje"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 50
+  },
+  {
+   "id": "pr-tf-58",
+   "matricula": "PR-TF 58",
+   "nombre": "Camino del Risco",
+   "modalidad": "Lineal",
+   "inicio": "Casablanca (Buenavista)",
+   "fin": "Teno Alto",
+   "distanciaKm": 3.73,
+   "alturaMin": 115,
+   "alturaMax": 784,
+   "desnivelPositivo": 844,
+   "desnivelNegativo": 186,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 195
+  },
+  {
+   "id": "sl-tf-904",
+   "matricula": "SL-TF 904",
+   "nombre": "Camino del Socorro - Punta Los Picos",
+   "modalidad": "Lineal",
+   "inicio": "Camino del Socorro, a la altura de la rotonda de la Avioneta, Manzana 13, Polígono Industrial de Güímar.",
+   "fin": "Sendero Camino de la Mar, a la altura de la Punta de los Picos.",
+   "distanciaKm": 2.37,
+   "alturaMin": 14,
+   "alturaMax": 74,
+   "desnivelPositivo": 49,
+   "desnivelNegativo": 80,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 50
+  },
+  {
+   "id": "sl-tf-303",
+   "matricula": "SL-TF 303",
+   "nombre": "Camino Los Panascos",
+   "modalidad": "Lineal",
+   "inicio": "Ermita Nuestra Señora de la Candelaria, km 2 de la Carretera Escuela Hogar (TF-274), Las Barreras, El Rosario",
+   "fin": "Camino de Candelaria, zona del Barranco de los Valentines, El Rosario",
+   "distanciaKm": 2.6,
+   "alturaMin": 575,
+   "alturaMax": 875,
+   "desnivelPositivo": 17,
+   "desnivelNegativo": 314,
+   "municipios": [
+    "El Rosario"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido de Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 65
+  },
+  {
+   "id": "pr-tf-40-1",
+   "matricula": "PR-TF 40.1",
+   "nombre": "Camino Punta del Risco",
+   "modalidad": "Variante",
+   "inicio": "Cruce del Cno Bco. La Calera y Cno. Las Traviesas",
+   "fin": "PRTF40 en pista tubería (Punta del Risco)",
+   "distanciaKm": 1.43,
+   "alturaMin": 871,
+   "alturaMax": 1142,
+   "desnivelPositivo": 86,
+   "desnivelNegativo": 357,
+   "municipios": [
+    "Los Realejos"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 60
+  },
+  {
+   "id": "camino-viejo-de-candelaria",
+   "matricula": "",
+   "nombre": "Camino Viejo de Candelaria",
+   "modalidad": "Lineal",
+   "inicio": "Llano del Moro",
+   "fin": "Igueste de Candelaria",
+   "distanciaKm": 10.44,
+   "alturaMin": 272,
+   "alturaMax": 628,
+   "desnivelPositivo": 405,
+   "desnivelNegativo": 719,
+   "municipios": [
+    "Candelaria",
+    "El Rosario",
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 270
+  },
+  {
+   "id": "pr-tf-35-1",
+   "matricula": "PR-TF 35.1",
+   "nombre": "Casa del Agua - Pinolere",
+   "modalidad": "Derivación",
+   "inicio": "La Caldera",
+   "fin": "Pinolere (por Cno. Candelaria)",
+   "distanciaKm": 4.22,
+   "alturaMin": 750,
+   "alturaMax": 1204,
+   "desnivelPositivo": 235,
+   "desnivelNegativo": 627,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido La Resbala",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 145
+  },
+  {
+   "id": "pr-tf-03",
+   "matricula": "PR-TF 03",
+   "nombre": "Casas de La Cumbre - Valle Brosque - Casa Forestal",
+   "modalidad": "Lineal",
+   "inicio": "Casas de La Cumbre",
+   "fin": "Casa Forestal",
+   "distanciaKm": 6.33,
+   "alturaMin": 266,
+   "alturaMax": 934,
+   "desnivelPositivo": 792,
+   "desnivelNegativo": 784,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 275
+  },
+  {
+   "id": "pnt-37",
+   "matricula": "PNT-37",
+   "nombre": "Cerrillar - Carnicería",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 2 en el lomo del Cerrillar",
+   "fin": "Sendero nº 20 en la Montaña de la Carnicería",
+   "distanciaKm": 3.02,
+   "alturaMin": 2214,
+   "alturaMax": 2328,
+   "desnivelPositivo": 173,
+   "desnivelNegativo": 84,
+   "municipios": [
+    "Fasnia",
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 80
+  },
+  {
+   "id": "pnt-28",
+   "matricula": "PNT-28",
+   "nombre": "Chafarí",
+   "modalidad": "Lineal",
+   "inicio": "PK 0,6 de la carretera TF-38",
+   "fin": "Sendero nº 9 en la zona superior de las Narices del Teide",
+   "distanciaKm": 6.6,
+   "alturaMin": 2035,
+   "alturaMax": 2746,
+   "desnivelPositivo": 756,
+   "desnivelNegativo": 47,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 215
+  },
+  {
+   "id": "pr-tf-06-1",
+   "matricula": "PR-TF 06.1",
+   "nombre": "Chamorga - Casas de Tafada - Faro de Anaga",
+   "modalidad": "Variante",
+   "inicio": "Chamorga",
+   "fin": "Faro de Anaga",
+   "distanciaKm": 2.78,
+   "alturaMin": 271,
+   "alturaMax": 619,
+   "desnivelPositivo": 211,
+   "desnivelNegativo": 412,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 105
+  },
+  {
+   "id": "pr-tf-05",
+   "matricula": "PR-TF 05",
+   "nombre": "Chamorga - Igueste de San Andrés",
+   "modalidad": "Lineal",
+   "inicio": "Igueste de San Andrés",
+   "fin": "Chamorga",
+   "distanciaKm": 9.88,
+   "alturaMin": 17,
+   "alturaMax": 642,
+   "desnivelPositivo": 694,
+   "desnivelNegativo": 1150,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga",
+    "Reserva Natural Integral Ijuana"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 340
+  },
+  {
+   "id": "pnt-18",
+   "matricula": "PNT-18",
+   "nombre": "Chavao",
+   "modalidad": "Lineal",
+   "inicio": "Cruce de Boca Tauce",
+   "fin": "Mirador de las Narices del Teide",
+   "distanciaKm": 4.42,
+   "alturaMin": 2039,
+   "alturaMax": 2086,
+   "desnivelPositivo": 163,
+   "desnivelNegativo": 124,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 100
+  },
+  {
+   "id": "sl-tf-203",
+   "matricula": "SL-TF 203",
+   "nombre": "Chío - Área Recreativa de Chío (Los Arenales)",
+   "modalidad": "Lineal",
+   "inicio": "Bodega Comarcal de Guía de Isora. Carretera TF 38 Chío – Boca Tauce, punto kilométrico 27,7, Chío",
+   "fin": "Área Recreativa de Chío, Carretera Chío - Boca Tauce (TF-38), desvío kilómetro 12,6",
+   "distanciaKm": 7.58,
+   "alturaMin": 773,
+   "alturaMax": 1583,
+   "desnivelPositivo": 887,
+   "desnivelNegativo": 77,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 255
+  },
+  {
+   "id": "sl-tf-201",
+   "matricula": "SL-TF 201",
+   "nombre": "Chío - Arguayo",
+   "modalidad": "Lineal",
+   "inicio": "Punto kilométrico 28 de la Carretera Chío – Boca Tauce (TF 38), Chío",
+   "fin": "Centro Alfarero y Museo Etnográfico Cha Domitila, Calle Carretera General, 35, Arguayo",
+   "distanciaKm": 3.91,
+   "alturaMin": 731,
+   "alturaMax": 1010,
+   "desnivelPositivo": 338,
+   "desnivelNegativo": 153,
+   "municipios": [
+    "Guía de Isora",
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 120
+  },
+  {
+   "id": "pr-tf-69",
+   "matricula": "PR-TF 69",
+   "nombre": "Chío - Vera de Erques",
+   "modalidad": "Lineal",
+   "inicio": "Chío (Pk 33 de la carretera TF-82)",
+   "fin": "Vera de Erques (Pk 11 de la carretera TF-465)",
+   "distanciaKm": 14.9,
+   "alturaMin": 686,
+   "alturaMax": 1110,
+   "desnivelPositivo": 1262,
+   "desnivelNegativo": 1126,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural Montaña Tejina",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 495
+  },
+  {
+   "id": "pnt-14",
+   "matricula": "PNT-14",
+   "nombre": "Circular Alto de Guamaso",
+   "modalidad": "Circular",
+   "inicio": "Km 42.3 de la carretera TF-24",
+   "fin": "Cruce de carreteras del Portillo",
+   "distanciaKm": 2.86,
+   "alturaMin": 2019,
+   "alturaMax": 2081,
+   "desnivelPositivo": 87,
+   "desnivelNegativo": 133,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 65
+  },
+  {
+   "id": "pnt-36",
+   "matricula": "PNT-36",
+   "nombre": "Circular Alto de La Fortaleza",
+   "modalidad": "Circular",
+   "inicio": "Sendero nº 29 junto a la Cruz de Fregel",
+   "fin": "Sendero nº 29 junto a la Cruz de Fregel",
+   "distanciaKm": 2.19,
+   "alturaMin": 2085,
+   "alturaMax": 2162,
+   "desnivelPositivo": 93,
+   "desnivelNegativo": 93,
+   "municipios": [
+    "Los Realejos",
+    "San Juan de la Rambla"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 55
+  },
+  {
+   "id": "pr-tf-43-5",
+   "matricula": "PR-TF 43.5",
+   "nombre": "Circular Área Recreativa Arenas Negras",
+   "modalidad": "Circular",
+   "inicio": "Area Recreativa de Arenas Negras",
+   "fin": "Area Recreativa de Arenas Negras",
+   "distanciaKm": 5.85,
+   "alturaMin": 1227,
+   "alturaMax": 1389,
+   "desnivelPositivo": 248,
+   "desnivelNegativo": 248,
+   "municipios": [
+    "El Tanque",
+    "Garachico"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal",
+    "Reserva Natural Especial del Chinyero"
+   ],
+   "zona": "Chinyero",
+   "tiempoEstimadoMin": 145
+  },
+  {
+   "id": "pr-tf-25-1",
+   "matricula": "PR-TF 25.1",
+   "nombre": "Circular Área Recreativa Las Raíces",
+   "modalidad": "Circular",
+   "inicio": "Área recreativa Las Raíces",
+   "fin": "Área recreativa Las Raíces",
+   "distanciaKm": 5.35,
+   "alturaMin": 934,
+   "alturaMax": 1055,
+   "desnivelPositivo": 329,
+   "desnivelNegativo": 329,
+   "municipios": [
+    "El Rosario"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 155
+  },
+  {
+   "id": "pr-tf-25-4",
+   "matricula": "PR-TF 25.4",
+   "nombre": "Circular Área Recreativa Lomo de La Jara",
+   "modalidad": "Variante",
+   "inicio": "Área recreativa Lomo de La Jara",
+   "fin": "Área recreativa Lomo de La Jara",
+   "distanciaKm": 2.57,
+   "alturaMin": 814,
+   "alturaMax": 920,
+   "desnivelPositivo": 169,
+   "desnivelNegativo": 169,
+   "municipios": [
+    "Tacoronte"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 75
+  },
+  {
+   "id": "pnt-02",
+   "matricula": "PNT-02",
+   "nombre": "Circular Arenas Negras",
+   "modalidad": "Circular",
+   "inicio": "Centro de Visitantes del Portilllo",
+   "fin": "Centro de Visitantes del Portilllo",
+   "distanciaKm": 8.05,
+   "alturaMin": 2046,
+   "alturaMax": 2297,
+   "desnivelPositivo": 329,
+   "desnivelNegativo": 329,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 195
+  },
+  {
+   "id": "sl-tf-81",
+   "matricula": "SL-TF 81",
+   "nombre": "Circular Camino de La Orilla del Monte",
+   "modalidad": "Circular",
+   "inicio": "Junto Arboretum Aguamansa",
+   "fin": "Junto Arboretum Aguamansa",
+   "distanciaKm": 3.88,
+   "alturaMin": 1040,
+   "alturaMax": 1191,
+   "desnivelPositivo": 219,
+   "desnivelNegativo": 219,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 105
+  },
+  {
+   "id": "circular-de-bolico-corta",
+   "matricula": "",
+   "nombre": "Circular de Bolico (Corta)",
+   "modalidad": "Circular",
+   "inicio": "Aparcamiento cercano al Albergue de Bolico, frente al depósito de agua (antes de llegar al portón de entrada del Albergue), en el Camino Charco las Portelas, Las Portelas.",
+   "fin": "Aparcamiento cercano al Albergue de Bolico, frente al depósito de agua (antes de llegar al portón de entrada del Albergue), en el Camino Charco las Portelas, Las Portelas.",
+   "distanciaKm": 2.43,
+   "alturaMin": 802,
+   "alturaMax": 971,
+   "desnivelPositivo": 183,
+   "desnivelNegativo": 183,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 80
+  },
+  {
+   "id": "circular-de-bolico-larga",
+   "matricula": "",
+   "nombre": "Circular de Bolico (Larga)",
+   "modalidad": "Circular",
+   "inicio": "Biblioteca de Las Portelas, Carretera Las Portelas (TF-436), kilómetro 8,8.",
+   "fin": "Biblioteca de Las Portelas, Carretera Las Portelas (TF-436), kilómetro 8,8.",
+   "distanciaKm": 7.26,
+   "alturaMin": 673,
+   "alturaMax": 1159,
+   "desnivelPositivo": 592,
+   "desnivelNegativo": 592,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 240
+  },
+  {
+   "id": "circular-de-bolico-media",
+   "matricula": "",
+   "nombre": "Circular de Bolico (Media)",
+   "modalidad": "Circular",
+   "inicio": "Aparcamiento cercano al Albergue de Bolico, frente al depósito de agua (antes de llegar al portón de entrada del Albergue), en el Camino Charco las Portelas, Las Portelas.",
+   "fin": "Aparcamiento cercano al Albergue de Bolico, frente al depósito de agua (antes de llegar al portón de entrada del Albergue), en el Camino Charco las Portelas, Las Portelas.",
+   "distanciaKm": 3.67,
+   "alturaMin": 802,
+   "alturaMax": 1070,
+   "desnivelPositivo": 294,
+   "desnivelNegativo": 294,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 120
+  },
+  {
+   "id": "circular-de-los-sentidos-1-dejate-sorprender",
+   "matricula": "",
+   "nombre": "Circular de los Sentidos 1.- Déjate sorprender",
+   "modalidad": "Circular",
+   "inicio": "Cruz del Carmen",
+   "fin": "Cruz del Carmen",
+   "distanciaKm": 0.96,
+   "alturaMin": 891,
+   "alturaMax": 951,
+   "desnivelPositivo": 68,
+   "desnivelNegativo": 68,
+   "municipios": [
+    "La Laguna",
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 30
+  },
+  {
+   "id": "circular-de-los-sentidos-2-lo-que-encierra-el-monteverde",
+   "matricula": "",
+   "nombre": "Circular de los Sentidos 2.- Lo que encierra el Monteverde",
+   "modalidad": "Circular",
+   "inicio": "Cruz del Carmen",
+   "fin": "Cruz del Carmen",
+   "distanciaKm": 1.24,
+   "alturaMin": 869,
+   "alturaMax": 951,
+   "desnivelPositivo": 91,
+   "desnivelNegativo": 91,
+   "municipios": [
+    "La Laguna",
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 40
+  },
+  {
+   "id": "circular-el-palmar-baracan-por-teno-alto",
+   "matricula": "",
+   "nombre": "Circular El Palmar - Baracán, por Teno Alto",
+   "modalidad": "Circular",
+   "inicio": "Centro de Visitantes Los Pedregales, Parque Rural de Teno, Carretera de Buenavista (TF-436), km 6.",
+   "fin": "Centro de Visitantes Los Pedregales, Parque Rural de Teno, Carretera de Buenavista (TF-436), km 6.",
+   "distanciaKm": 9.66,
+   "alturaMin": 530,
+   "alturaMax": 975,
+   "desnivelPositivo": 776,
+   "desnivelNegativo": 776,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 320
+  },
+  {
+   "id": "circular-el-palmar-monte-del-agua-por-las-lagunetas",
+   "matricula": "",
+   "nombre": "Circular El Palmar - Monte del Agua, por Las Lagunetas",
+   "modalidad": "Circular",
+   "inicio": "Inicio de la Calle Los Llanitos, en el Camino Las Canales, El Palmar, Buenavista del Norte.",
+   "fin": "Inicio de la Calle Los Llanitos, en el Camino Las Canales, El Palmar, Buenavista del Norte.",
+   "distanciaKm": 7.3,
+   "alturaMin": 511,
+   "alturaMax": 817,
+   "desnivelPositivo": 463,
+   "desnivelNegativo": 463,
+   "municipios": [
+    "Buenavista del Norte",
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 215
+  },
+  {
+   "id": "circular-erjos-monte-del-agua-por-fuente-los-loros",
+   "matricula": "",
+   "nombre": "Circular Erjos - Monte del Agua, por Fuente Los Loros",
+   "modalidad": "Circular",
+   "inicio": "Calle Las Cruces, Erjos.",
+   "fin": "Calle Las Cruces, Erjos.",
+   "distanciaKm": 9.26,
+   "alturaMin": 939,
+   "alturaMax": 1251,
+   "desnivelPositivo": 758,
+   "desnivelNegativo": 758,
+   "municipios": [
+    "Buenavista del Norte",
+    "El Tanque",
+    "Los Silos",
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 310
+  },
+  {
+   "id": "pr-tf-35",
+   "matricula": "PR-TF 35",
+   "nombre": "Circular La Caldera - Mamio - La Caldera",
+   "modalidad": "Circular",
+   "inicio": "La Caldera",
+   "fin": "La Caldera",
+   "distanciaKm": 5.57,
+   "alturaMin": 1006,
+   "alturaMax": 1192,
+   "desnivelPositivo": 369,
+   "desnivelNegativo": 369,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 165
+  },
+  {
+   "id": "circular-la-ensillada-cabezo-de-tejo-la-ensillada-reserva-natural-integral-el-pijaral",
+   "matricula": "",
+   "nombre": "Circular La Ensillada - Cabezo de Tejo - La Ensillada (Reserva Natural Integral El Pijaral)",
+   "modalidad": "Circular",
+   "inicio": "Carretera El Bailadero (TF-123), kilómetro 4,9",
+   "fin": "Carretera El Bailadero (TF-123), kilómetro 4,9",
+   "distanciaKm": 6.44,
+   "alturaMin": 758,
+   "alturaMax": 896,
+   "desnivelPositivo": 574,
+   "desnivelNegativo": 574,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga",
+    "Reserva Natural Integral Pijaral"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 225
+  },
+  {
+   "id": "pr-tf-40",
+   "matricula": "PR-TF 40",
+   "nombre": "Circular Ladera de Tigaiga",
+   "modalidad": "Circular",
+   "inicio": "El Realejo Alto",
+   "fin": "El Realejo Alto",
+   "distanciaKm": 14.75,
+   "alturaMin": 351,
+   "alturaMax": 1267,
+   "desnivelPositivo": 1653,
+   "desnivelNegativo": 1653,
+   "municipios": [
+    "Los Realejos"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 595
+  },
+  {
+   "id": "sl-tf-301",
+   "matricula": "SL-TF 301",
+   "nombre": "Circular Las Barreras",
+   "modalidad": "Circular",
+   "inicio": "Ermita Nuestra Señora del Rosario, final de la Carretera La Ermita, Machado",
+   "fin": "Ermita Nuestra Señora del Rosario, final de la Carretera La Ermita, Machado",
+   "distanciaKm": 5.87,
+   "alturaMin": 390,
+   "alturaMax": 769,
+   "desnivelPositivo": 447,
+   "desnivelNegativo": 447,
+   "municipios": [
+    "El Rosario"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 190
+  },
+  {
+   "id": "sl-tf-302",
+   "matricula": "SL-TF 302",
+   "nombre": "Circular Las Erillas",
+   "modalidad": "Circular",
+   "inicio": "Rotonda al final de la Calle Grano de Oro, Las Erillas, El Rosario",
+   "fin": "Rotonda al final de la Calle Grano de Oro, Las Erillas, El Rosario",
+   "distanciaKm": 2.87,
+   "alturaMin": 1033,
+   "alturaMax": 1126,
+   "desnivelPositivo": 131,
+   "desnivelNegativo": 131,
+   "municipios": [
+    "El Rosario"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 75
+  },
+  {
+   "id": "sl-tf-294",
+   "matricula": "SL-TF 294",
+   "nombre": "Circular Los Brezos",
+   "modalidad": "Circular",
+   "inicio": "Parque Recreativo Los Brezos, Plaza de Araya o Charca del Pino",
+   "fin": "Parque Recreativo Los Brezos, Plaza de Araya o Charca del Pino",
+   "distanciaKm": 8.33,
+   "alturaMin": 467,
+   "alturaMax": 1070,
+   "desnivelPositivo": 807,
+   "desnivelNegativo": 807,
+   "municipios": [
+    "Candelaria"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido de Las Siete Lomas",
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 305
+  },
+  {
+   "id": "sl-tf-26",
+   "matricula": "SL-TF 26",
+   "nombre": "Circular Los Nateros - La Vica",
+   "modalidad": "Circular",
+   "inicio": "Los Nateros",
+   "fin": "Sendero PR-TF-25.3 en las proximidades del mirador de La Vica",
+   "distanciaKm": 5.42,
+   "alturaMin": 604,
+   "alturaMax": 867,
+   "desnivelPositivo": 367,
+   "desnivelNegativo": 367,
+   "municipios": [
+    "La Matanza de Acentejo"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 165
+  },
+  {
+   "id": "sl-tf-27",
+   "matricula": "SL-TF 27",
+   "nombre": "Circular Los Nateros - Morra del Pino",
+   "modalidad": "Circular",
+   "inicio": "Los Nateros (conexión con sendero PR-TF 25.3 y SL-TF 26)",
+   "fin": "Morra del Pino",
+   "distanciaKm": 6.72,
+   "alturaMin": 592,
+   "alturaMax": 1009,
+   "desnivelPositivo": 504,
+   "desnivelNegativo": 504,
+   "municipios": [
+    "La Matanza de Acentejo"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 215
+  },
+  {
+   "id": "sl-tf-900",
+   "matricula": "SL-TF 900",
+   "nombre": "Circular Montaña Grande",
+   "modalidad": "Circular",
+   "inicio": "Puente de El Socorro",
+   "fin": "Puente del Socorro",
+   "distanciaKm": 3.48,
+   "alturaMin": 81,
+   "alturaMax": 121,
+   "desnivelPositivo": 69,
+   "desnivelNegativo": 69,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 70
+  },
+  {
+   "id": "pnt-03",
+   "matricula": "PNT-03",
+   "nombre": "Circular Roques de García",
+   "modalidad": "Circular",
+   "inicio": "Mirador de La Ruleta",
+   "fin": "Mirador de La Ruleta",
+   "distanciaKm": 3.47,
+   "alturaMin": 2023,
+   "alturaMax": 2184,
+   "desnivelPositivo": 202,
+   "desnivelNegativo": 202,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 100
+  },
+  {
+   "id": "pnt-13",
+   "matricula": "PNT-13",
+   "nombre": "Circular Sámara",
+   "modalidad": "Lineal",
+   "inicio": "Km 7,5 de la carretera TF-38",
+   "fin": "Km 7,5 de la carretera TF-38",
+   "distanciaKm": 4.59,
+   "alturaMin": 1872,
+   "alturaMax": 2101,
+   "desnivelPositivo": 257,
+   "desnivelNegativo": 257,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 125
+  },
+  {
+   "id": "pr-tf-72",
+   "matricula": "PR-TF 72",
+   "nombre": "Circular Vilaflor - Paisaje Lunar - Vilaflor",
+   "modalidad": "Circular",
+   "inicio": "Plaza Vilaflor",
+   "fin": "Plaza Vilaflor",
+   "distanciaKm": 13.09,
+   "alturaMin": 1377,
+   "alturaMax": 1964,
+   "desnivelPositivo": 853,
+   "desnivelNegativo": 853,
+   "municipios": [
+    "Granadilla de Abona",
+    "Vilaflor"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 390
+  },
+  {
+   "id": "circular-vinatigos-centenarios-guardianes-centenarios",
+   "matricula": "",
+   "nombre": "Circular Viñátigos Centenarios - Guardianes Centenarios",
+   "modalidad": "Circular",
+   "inicio": "Centro de Información Patrimonial de Agua García",
+   "fin": "Centro de Información Patrimonial de Agua García",
+   "distanciaKm": 1.02,
+   "alturaMin": 814,
+   "alturaMax": 872,
+   "desnivelPositivo": 80,
+   "desnivelNegativo": 80,
+   "municipios": [
+    "Tacoronte"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 35
+  },
+  {
+   "id": "pnt-20",
+   "matricula": "PNT-20",
+   "nombre": "Circular Volcán de Fasnia",
+   "modalidad": "Circular",
+   "inicio": "Corral del Niño (PK 38 de la carretera TF-24)",
+   "fin": "Cruce de Izaña (PK 37,5 de la carretera TF-24)",
+   "distanciaKm": 8.23,
+   "alturaMin": 2180,
+   "alturaMax": 2327,
+   "desnivelPositivo": 224,
+   "desnivelNegativo": 224,
+   "municipios": [
+    "Fasnia"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 175
+  },
+  {
+   "id": "pr-tf-02-1",
+   "matricula": "PR-TF 02.1",
+   "nombre": "Conexión del PR TF 02 con PR TF 09 (por el Frontón)",
+   "modalidad": "Variante",
+   "inicio": "Degollada de Los Chiqueros",
+   "fin": "Lomo del Viso",
+   "distanciaKm": 0.45,
+   "alturaMin": 621,
+   "alturaMax": 699,
+   "desnivelPositivo": 33,
+   "desnivelNegativo": 111,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "pr-tf-43-4",
+   "matricula": "PR-TF 43.4",
+   "nombre": "Conexión La Montañeta con el Sendero PR TF 43",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR-TF-43 Garachico-Chinyero",
+   "fin": "Núcleo urbano de La Montañeta",
+   "distanciaKm": 0.67,
+   "alturaMin": 922,
+   "alturaMax": 973,
+   "desnivelPositivo": 4,
+   "desnivelNegativo": 54,
+   "municipios": [
+    "Garachico"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 15
+  },
+  {
+   "id": "sl-tf-81-1",
+   "matricula": "SL-TF 81.1",
+   "nombre": "Conexión Orilla del Monte - Pista de Benijos",
+   "modalidad": "Variante",
+   "inicio": "Camino La Orilla",
+   "fin": "Pista Benijos",
+   "distanciaKm": 0.5,
+   "alturaMin": 1053,
+   "alturaMax": 1117,
+   "desnivelPositivo": 3,
+   "desnivelNegativo": 67,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 15
+  },
+  {
+   "id": "pr-tf-25-6",
+   "matricula": "PR-TF 25.6",
+   "nombre": "Conexión PR TF 25.2 con PR TF 25.3",
+   "modalidad": "Enlace",
+   "inicio": "Las Lagunetas",
+   "fin": "Las Lagunetas",
+   "distanciaKm": 0.71,
+   "alturaMin": 1386,
+   "alturaMax": 1464,
+   "desnivelPositivo": 5,
+   "desnivelNegativo": 83,
+   "municipios": [
+    "La Matanza de Acentejo",
+    "La Victoria de Acentejo"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "pnt-21",
+   "matricula": "PNT-21",
+   "nombre": "Corral del Niño - Yegua Blanca",
+   "modalidad": "Lineal",
+   "inicio": "Corral del Niño (PK 38 de la carretera TF-24)",
+   "fin": "PK 33,3 de la carretera TF-24",
+   "distanciaKm": 6.42,
+   "alturaMin": 2097,
+   "alturaMax": 2289,
+   "desnivelPositivo": 187,
+   "desnivelNegativo": 256,
+   "municipios": [
+    "Fasnia",
+    "Güímar",
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 145
+  },
+  {
+   "id": "pr-tf-12",
+   "matricula": "PR-TF 12",
+   "nombre": "Cruz del Carmen - Bajamar",
+   "modalidad": "Lineal",
+   "inicio": "Cruz del Carmen/Bajamar",
+   "fin": "Bajamar/Cruz del Carmen",
+   "distanciaKm": 10.53,
+   "alturaMin": 31,
+   "alturaMax": 978,
+   "desnivelPositivo": 182,
+   "desnivelNegativo": 1099,
+   "municipios": [
+    "La Laguna",
+    "Tegueste"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 270
+  },
+  {
+   "id": "pr-tf-11",
+   "matricula": "PR-TF 11",
+   "nombre": "Cruz del Carmen - El Batán - Punta del Hidalgo",
+   "modalidad": "Lineal",
+   "inicio": "Cruz del Carmen/Punta del Hidalgo",
+   "fin": "Punta del Hidalgo/Cruz del Carmen",
+   "distanciaKm": 11.58,
+   "alturaMin": 64,
+   "alturaMax": 978,
+   "desnivelPositivo": 702,
+   "desnivelNegativo": 1587,
+   "municipios": [
+    "La Laguna"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural de Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 400
+  },
+  {
+   "id": "pr-tf-10",
+   "matricula": "PR-TF 10",
+   "nombre": "Cruz del Carmen - Punta del Hidalgo",
+   "modalidad": "Lineal",
+   "inicio": "Cruz del Carmen/Punta del Hidalgo",
+   "fin": "Cruz del Carmen/Punta del Hidalgo",
+   "distanciaKm": 9.88,
+   "alturaMin": 5,
+   "alturaMax": 950,
+   "desnivelPositivo": 625,
+   "desnivelNegativo": 1503,
+   "municipios": [
+    "La Laguna"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 355
+  },
+  {
+   "id": "pnt-38",
+   "matricula": "PNT-38",
+   "nombre": "Cuevas Negras",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 9 debajo del Lomo de Chío, junto a un antiguo asiento de colmenas)",
+   "fin": "Sendero nº 13 por encima del Volcán de La Botija",
+   "distanciaKm": 2.14,
+   "alturaMin": 2101,
+   "alturaMax": 2226,
+   "desnivelPositivo": 75,
+   "desnivelNegativo": 127,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 55
+  },
+  {
+   "id": "pr-tf-53-1",
+   "matricula": "PR-TF 53.1",
+   "nombre": "Cuevas Negras desvío Tierra del Trigo",
+   "modalidad": "Circular",
+   "inicio": "Cuevas Negras",
+   "fin": "Tierra del Trigo",
+   "distanciaKm": 2.26,
+   "alturaMin": 476,
+   "alturaMax": 640,
+   "desnivelPositivo": 195,
+   "desnivelNegativo": 146,
+   "municipios": [
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 75
+  },
+  {
+   "id": "pnt-31",
+   "matricula": "PNT-31",
+   "nombre": "Cumbres de Ucanca",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº4 en la zona de La Cañada del Capricho",
+   "fin": "En el Lomo del Asiento, bajo el Sombrero de Chasna al límite Sur del Parque Nacional del Teide",
+   "distanciaKm": 7.69,
+   "alturaMin": 2132,
+   "alturaMax": 2482,
+   "desnivelPositivo": 761,
+   "desnivelNegativo": 677,
+   "municipios": [
+    "La Orotava",
+    "Vilaflor"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 280
+  },
+  {
+   "id": "pnt-05",
+   "matricula": "PNT-05",
+   "nombre": "Degollada de Guajara",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 4 Siete Cañadas",
+   "fin": "Degollada de Guajara",
+   "distanciaKm": 1.18,
+   "alturaMin": 2182,
+   "alturaMax": 2385,
+   "desnivelPositivo": 216,
+   "desnivelNegativo": 13,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 50
+  },
+  {
+   "id": "pnt-29",
+   "matricula": "PNT-29",
+   "nombre": "Degollada del Cedro",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 1 en la zona conocida como Cañada de Los Guancheros",
+   "fin": "Límite del parque nacional, borde la la Ladera de Tigaiga",
+   "distanciaKm": 1.9,
+   "alturaMin": 1973,
+   "alturaMax": 2086,
+   "desnivelPositivo": 53,
+   "desnivelNegativo": 116,
+   "municipios": [
+    "La Orotava",
+    "Los Realejos",
+    "San Juan de la Rambla"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 45
+  },
+  {
+   "id": "pr-tf-10-1",
+   "matricula": "PR-TF 10.1",
+   "nombre": "Degollada Las Escaleras - Las Carboneras - Chinamada",
+   "modalidad": "Variante",
+   "inicio": "Las Escaleras",
+   "fin": "Chinamada",
+   "distanciaKm": 3.14,
+   "alturaMin": 610,
+   "alturaMax": 715,
+   "desnivelPositivo": 176,
+   "desnivelNegativo": 279,
+   "municipios": [
+    "La Laguna"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 95
+  },
+  {
+   "id": "pr-tf-12-2",
+   "matricula": "PR-TF 12.2",
+   "nombre": "Derivación a Pedro Álvarez (desde el Sendero PR TF 12)",
+   "modalidad": "Derivación",
+   "inicio": "Cuadras de Don Benito",
+   "fin": "Pedro Álvarez",
+   "distanciaKm": 3.48,
+   "alturaMin": 517,
+   "alturaMax": 845,
+   "desnivelPositivo": 52,
+   "desnivelNegativo": 362,
+   "municipios": [
+    "Tegueste"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 85
+  },
+  {
+   "id": "pr-tf-12-1",
+   "matricula": "PR-TF 12.1",
+   "nombre": "Derivación a Tegueste (desde el Sendero PR TF 12)",
+   "modalidad": "Derivación",
+   "inicio": "El Juntadero",
+   "fin": "Tegueste",
+   "distanciaKm": 5.27,
+   "alturaMin": 399,
+   "alturaMax": 757,
+   "desnivelPositivo": 132,
+   "desnivelNegativo": 491,
+   "municipios": [
+    "La Laguna",
+    "Tegueste"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 135
+  },
+  {
+   "id": "pr-tf-41-1",
+   "matricula": "PR-TF 41.1",
+   "nombre": "Derivación al Portillo - Ruta 0.4.0",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR-TF-41 Playa del Socorro-Pico Teide",
+   "fin": "El Portillo Alto",
+   "distanciaKm": 3.05,
+   "alturaMin": 2050,
+   "alturaMax": 2127,
+   "desnivelPositivo": 130,
+   "desnivelNegativo": 79,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 70
+  },
+  {
+   "id": "pr-tf-04",
+   "matricula": "PR-TF 04",
+   "nombre": "El Bailadero - Taganana",
+   "modalidad": "Lineal",
+   "inicio": "El Bailadero",
+   "fin": "Taganana",
+   "distanciaKm": 3.05,
+   "alturaMin": 162,
+   "alturaMax": 682,
+   "desnivelPositivo": 110,
+   "desnivelNegativo": 630,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 110
+  },
+  {
+   "id": "pr-tf-06",
+   "matricula": "PR-TF 06",
+   "nombre": "El Draguillo - Chamorga - Faro de Anaga",
+   "modalidad": "Lineal",
+   "inicio": "Chamorga/El Draguillo",
+   "fin": "Chamorga/El Draguillo",
+   "distanciaKm": 6.8,
+   "alturaMin": 70,
+   "alturaMax": 655,
+   "desnivelPositivo": 841,
+   "desnivelNegativo": 749,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 285
+  },
+  {
+   "id": "sl-tf-206",
+   "matricula": "SL-TF 206",
+   "nombre": "El Jaral - Guía de Isora",
+   "modalidad": "Lineal",
+   "inicio": "Calle Santiago Apóstol, en el cruce con la Calle Niágara, El Jaral",
+   "fin": "Plaza Nuestra Señora de la Luz, Calle Ayuntamiento, Guía de Isora",
+   "distanciaKm": 3.68,
+   "alturaMin": 576,
+   "alturaMax": 847,
+   "desnivelPositivo": 166,
+   "desnivelNegativo": 421,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 110
+  },
+  {
+   "id": "sl-tf-294-1",
+   "matricula": "SL-TF 294.1",
+   "nombre": "El Moralito",
+   "modalidad": "Derivación",
+   "inicio": "Plaza de Malpaís (Candelaria)",
+   "fin": "Sendero SL-TF 294 en El Pino",
+   "distanciaKm": 2.51,
+   "alturaMin": 352,
+   "alturaMax": 645,
+   "desnivelPositivo": 321,
+   "desnivelNegativo": 83,
+   "municipios": [
+    "Candelaria"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 90
+  },
+  {
+   "id": "pr-tf-56",
+   "matricula": "PR-TF 56",
+   "nombre": "El Palmar - Casas de La Cumbre",
+   "modalidad": "Lineal",
+   "inicio": "El Palmar",
+   "fin": "Casas de la Cumbre(Bolico)",
+   "distanciaKm": 5.62,
+   "alturaMin": 508,
+   "alturaMax": 1155,
+   "desnivelPositivo": 694,
+   "desnivelNegativo": 48,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 190
+  },
+  {
+   "id": "sl-tf-903",
+   "matricula": "SL-TF 903",
+   "nombre": "El Socorro - Montaña Grande (Camino del Socorro)",
+   "modalidad": "Lineal",
+   "inicio": "El Socorro",
+   "fin": "Montaña Grande",
+   "distanciaKm": 1.73,
+   "alturaMin": 21,
+   "alturaMax": 98,
+   "desnivelPositivo": 79,
+   "desnivelNegativo": 2,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 40
+  },
+  {
+   "id": "sl-tf-901",
+   "matricula": "SL-TF 901",
+   "nombre": "El Socorro - Puertito de Güímar (Camino de la mar)",
+   "modalidad": "Lineal",
+   "inicio": "El Socorro",
+   "fin": "Puertito de Güímar",
+   "distanciaKm": 4.31,
+   "alturaMin": 0,
+   "alturaMax": 31,
+   "desnivelPositivo": 135,
+   "desnivelNegativo": 148,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 95
+  },
+  {
+   "id": "pr-tf-25-5",
+   "matricula": "PR-TF 25.5",
+   "nombre": "Enlace GR 131 (Anaga – Chasna) con PR-TF 25 (Las Raíces – Lomo La Jara)",
+   "modalidad": "Lineal",
+   "inicio": "Sendero GR-131 en Cruz de Fune",
+   "fin": "Sendero PR-TF 25 Las Raíces - Lomo La Jara",
+   "distanciaKm": 0.16,
+   "alturaMin": 996,
+   "alturaMax": 1002,
+   "desnivelPositivo": 1,
+   "desnivelNegativo": 6,
+   "municipios": [
+    "Tacoronte"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "sl-tf-900-1",
+   "matricula": "SL-TF 900.1",
+   "nombre": "Enlace Montaña Grande – Camino del Socorro",
+   "modalidad": "Enlace",
+   "inicio": "Montaña Grande",
+   "fin": "Camino del Socorro",
+   "distanciaKm": 0.47,
+   "alturaMin": 69,
+   "alturaMax": 82,
+   "desnivelPositivo": 3,
+   "desnivelNegativo": 15,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "sl-tf-900-4",
+   "matricula": "SL-TF 900.4",
+   "nombre": "Enlace Montaña Grande con SL TF 902",
+   "modalidad": "Enlace",
+   "inicio": "Montaña Grande",
+   "fin": "SL TF 902",
+   "distanciaKm": 0.1,
+   "alturaMin": 103,
+   "alturaMax": 108,
+   "desnivelPositivo": 0,
+   "desnivelNegativo": 5,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "sl-tf-900-2",
+   "matricula": "SL-TF 900.2",
+   "nombre": "Enlace Montaña Grande con SL TF 904",
+   "modalidad": "Enlace",
+   "inicio": "Montaña Grande",
+   "fin": "SL TF 904",
+   "distanciaKm": 0.36,
+   "alturaMin": 63,
+   "alturaMax": 82,
+   "desnivelPositivo": 0,
+   "desnivelNegativo": 19,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "sl-tf-900-3",
+   "matricula": "SL-TF 900.3",
+   "nombre": "Enlace Montaña Grande con SL TF 904",
+   "modalidad": "Enlace",
+   "inicio": "Montaña El Socorro",
+   "fin": "SL TF 904",
+   "distanciaKm": 0.39,
+   "alturaMin": 74,
+   "alturaMax": 95,
+   "desnivelPositivo": 1,
+   "desnivelNegativo": 22,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "pr-tf-70-6",
+   "matricula": "PR-TF 70.6",
+   "nombre": "Enlace PR TF 70.1 con PR TF 70.2",
+   "modalidad": "Enlace",
+   "inicio": "Sendero PR-TF-71.1",
+   "fin": "Sendero PR-TF-70.2",
+   "distanciaKm": 0.84,
+   "alturaMin": 1832,
+   "alturaMax": 1875,
+   "desnivelPositivo": 44,
+   "desnivelNegativo": 64,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 25
+  },
+  {
+   "id": "pr-tf-70-5",
+   "matricula": "PR-TF 70.5",
+   "nombre": "Enlace PR-TF 70 con PR-TF 70.3",
+   "modalidad": "Enlace",
+   "inicio": "Sendero PR-TF-70 Guía-Tágara-Boca Tauce",
+   "fin": "Sendero PR-TF-70.3 Chavao",
+   "distanciaKm": 3.63,
+   "alturaMin": 1579,
+   "alturaMax": 1716,
+   "desnivelPositivo": 385,
+   "desnivelNegativo": 375,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 140
+  },
+  {
+   "id": "pr-tf-52",
+   "matricula": "PR-TF 52",
+   "nombre": "Erjos - Las Portelas",
+   "modalidad": "Lineal",
+   "inicio": "Erjos",
+   "fin": "Las Portelas",
+   "distanciaKm": 10.69,
+   "alturaMin": 690,
+   "alturaMax": 1038,
+   "desnivelPositivo": 798,
+   "desnivelNegativo": 1106,
+   "municipios": [
+    "Buenavista del Norte",
+    "El Tanque",
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 365
+  },
+  {
+   "id": "pr-tf-43",
+   "matricula": "PR-TF 43",
+   "nombre": "Garachico - Chinyero",
+   "modalidad": "Lineal",
+   "inicio": "Núcleo Garachico",
+   "fin": "Chinyero",
+   "distanciaKm": 18.71,
+   "alturaMin": 15,
+   "alturaMax": 1540,
+   "desnivelPositivo": 1810,
+   "desnivelNegativo": 423,
+   "municipios": [
+    "El Tanque",
+    "Garachico",
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Acantilados de La Culata",
+    "Parque Natural Corona Forestal",
+    "Reserva Natural Especial Chinyero"
+   ],
+   "zona": "Chinyero",
+   "tiempoEstimadoMin": 585
+  },
+  {
+   "id": "pr-tf-70",
+   "matricula": "PR-TF 70",
+   "nombre": "Guía - Tágara - Boca Tauce",
+   "modalidad": "Lineal",
+   "inicio": "Núcleo de Guía de Isora",
+   "fin": "Casa Juan Évora (Boca Tauce)",
+   "distanciaKm": 14.45,
+   "alturaMin": 590,
+   "alturaMax": 2078,
+   "desnivelPositivo": 1861,
+   "desnivelNegativo": 403,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 525
+  },
+  {
+   "id": "hija-cambada",
+   "matricula": "",
+   "nombre": "Hija Cambada",
+   "modalidad": "Lineal",
+   "inicio": "Senderos PR-TF-11 y PR-TF-12 en las proximidades del restaurante Cruz del Carmen",
+   "fin": "Sendero PRA-13 Hija Cambada-La Estercolada",
+   "distanciaKm": 0.59,
+   "alturaMin": 895,
+   "alturaMax": 951,
+   "desnivelPositivo": 7,
+   "desnivelNegativo": 62,
+   "municipios": [
+    "La Laguna"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 15
+  },
+  {
+   "id": "pr-tf-71-2",
+   "matricula": "PR-TF 71.2",
+   "nombre": "Ifonche - La Quinta (Camino de Ifonche)",
+   "modalidad": "Lineal",
+   "inicio": "Restaurante El Dornajo, Carretera TF 567, Ifonche y Benítez",
+   "fin": "Calle Santa Margarita, La Quinta, Adeje",
+   "distanciaKm": 6.49,
+   "alturaMin": 930,
+   "alturaMax": 1128,
+   "desnivelPositivo": 425,
+   "desnivelNegativo": 523,
+   "municipios": [
+    "Adeje"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido de Ifonche",
+    "Parque Natural de Corona Forestal",
+    "Reserva Natural Especial del Barranco del Infierno"
+   ],
+   "zona": "Barranco del Infierno",
+   "tiempoEstimadoMin": 200
+  },
+  {
+   "id": "pnt-17",
+   "matricula": "PNT-17",
+   "nombre": "Igueque",
+   "modalidad": "Lineal",
+   "inicio": "PK 33, 3 de la carretera TF-24",
+   "fin": "La Crucita (PK 30 de la carretera TF-24)",
+   "distanciaKm": 2.65,
+   "alturaMin": 1980,
+   "alturaMax": 2240,
+   "desnivelPositivo": 72,
+   "desnivelNegativo": 313,
+   "municipios": [
+    "Arafo",
+    "Güímar",
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 75
+  },
+  {
+   "id": "pr-tf-05-1",
+   "matricula": "PR-TF 05.1",
+   "nombre": "Igueste de San Andrés - El Semáforo",
+   "modalidad": "Derivación",
+   "inicio": "Igueste de San Andrés",
+   "fin": "El Semáforo",
+   "distanciaKm": 2.12,
+   "alturaMin": 17,
+   "alturaMax": 345,
+   "desnivelPositivo": 409,
+   "desnivelNegativo": 190,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 105
+  },
+  {
+   "id": "interpretado-autoguiado-circular-bosque-de-los-enigmas",
+   "matricula": "",
+   "nombre": "Interpretado Autoguiado Circular Bosque de Los Enigmas",
+   "modalidad": "Circular",
+   "inicio": "Cruz del Carmen",
+   "fin": "Cruz del Carmen",
+   "distanciaKm": 4.78,
+   "alturaMin": 807,
+   "alturaMax": 978,
+   "desnivelPositivo": 233,
+   "desnivelNegativo": 233,
+   "municipios": [
+    "La Laguna",
+    "Tegueste"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 125
+  },
+  {
+   "id": "interpretado-circular-de-taganana",
+   "matricula": "",
+   "nombre": "Interpretado Circular de Taganana",
+   "modalidad": "Circular",
+   "inicio": "Cruce Camino La Cuestilla con Vía Caserío El Cabezo",
+   "fin": "Cruce Camino La Cuestilla con Vía Caserío El Cabezo",
+   "distanciaKm": 1.08,
+   "alturaMin": 155,
+   "alturaMax": 225,
+   "desnivelPositivo": 88,
+   "desnivelNegativo": 88,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 35
+  },
+  {
+   "id": "la-asomada-cruz-de-afur-zona-de-exclusion-monte-aguirre",
+   "matricula": "",
+   "nombre": "La Asomada - Cruz de Afur (Zona de Exclusión Monte Aguirre)",
+   "modalidad": "Lineal",
+   "inicio": "Pista Mirador de Jardina",
+   "fin": "Carretera a Pico del Inglés",
+   "distanciaKm": 2.37,
+   "alturaMin": 761,
+   "alturaMax": 986,
+   "desnivelPositivo": 391,
+   "desnivelNegativo": 173,
+   "municipios": [
+    "La Laguna",
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 105
+  },
+  {
+   "id": "pnt-01",
+   "matricula": "PNT-01",
+   "nombre": "La Fortaleza",
+   "modalidad": "Lineal",
+   "inicio": "Centro de Visitantes del Portilllo",
+   "fin": "Límite del parque nacional, Cuesta de La Fortaleza",
+   "distanciaKm": 5.48,
+   "alturaMin": 1900,
+   "alturaMax": 2084,
+   "desnivelPositivo": 121,
+   "desnivelNegativo": 276,
+   "municipios": [
+    "La Orotava",
+    "San Juan de la Rambla"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 120
+  },
+  {
+   "id": "sl-tf-296",
+   "matricula": "SL-TF 296",
+   "nombre": "La Mesa",
+   "modalidad": "Lineal",
+   "inicio": "Plaza Dimas Coello (Igueste de Candelaria)",
+   "fin": "Plaza de Araya",
+   "distanciaKm": 6.64,
+   "alturaMin": 175,
+   "alturaMax": 806,
+   "desnivelPositivo": 676,
+   "desnivelNegativo": 842,
+   "municipios": [
+    "Candelaria"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 265
+  },
+  {
+   "id": "pnt-12",
+   "matricula": "PNT-12",
+   "nombre": "La Rambleta - Mirador Pico Viejo",
+   "modalidad": "Lineal",
+   "inicio": "La Rambleta",
+   "fin": "Mirador de Pico Viejo",
+   "distanciaKm": 0.72,
+   "alturaMin": 3499,
+   "alturaMax": 3553,
+   "desnivelPositivo": 21,
+   "desnivelNegativo": 66,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "sl-tf-301-1",
+   "matricula": "SL-TF 301.1",
+   "nombre": "Las Barreras - Las Raíces",
+   "modalidad": "Derivación",
+   "inicio": "Sendero SL TF 301 Circular Las Barreras, en el Camino de Las Barreras, El Rosario",
+   "fin": "Pista BC 2.1 Campamento de La Esperanza",
+   "distanciaKm": 1.15,
+   "alturaMin": 769,
+   "alturaMax": 948,
+   "desnivelPositivo": 180,
+   "desnivelNegativo": 1,
+   "municipios": [
+    "El Rosario"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 45
+  },
+  {
+   "id": "pr-tf-25-2",
+   "matricula": "PR-TF 25.2",
+   "nombre": "Las Lagunetas - Área Recreativa Hoya del Abade",
+   "modalidad": "Derivación",
+   "inicio": "Las Lagunetas (Km 16,5 de la carretera TF-24)",
+   "fin": "Área recreativa Hoya del Abade",
+   "distanciaKm": 5.86,
+   "alturaMin": 1005,
+   "alturaMax": 1483,
+   "desnivelPositivo": 241,
+   "desnivelNegativo": 597,
+   "municipios": [
+    "Candelaria",
+    "La Matanza de Acentejo",
+    "La Victoria de Acentejo"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 170
+  },
+  {
+   "id": "pr-tf-25-3",
+   "matricula": "PR-TF 25.3",
+   "nombre": "Las Lagunetas - Los Nateros",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR-TF-25 Las Raíces-Lomo de la Jara (Montaña Agustinos)",
+   "fin": "Los Nateros",
+   "distanciaKm": 6.25,
+   "alturaMin": 636,
+   "alturaMax": 1400,
+   "desnivelPositivo": 82,
+   "desnivelNegativo": 808,
+   "municipios": [
+    "El Sauzal",
+    "La Matanza de Acentejo"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 165
+  },
+  {
+   "id": "pr-tf-01",
+   "matricula": "PR-TF 01",
+   "nombre": "Las Mercedes - Cruz del Carmen",
+   "modalidad": "Lineal",
+   "inicio": "Plaza de Las Mercedes",
+   "fin": "Mirador de la Cruz del Carmen",
+   "distanciaKm": 2.5,
+   "alturaMin": 651,
+   "alturaMax": 951,
+   "desnivelPositivo": 327,
+   "desnivelNegativo": 27,
+   "municipios": [
+    "La Laguna",
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 90
+  },
+  {
+   "id": "pr-tf-54",
+   "matricula": "PR-TF 54",
+   "nombre": "Las Moradas",
+   "modalidad": "Lineal",
+   "inicio": "Erjos",
+   "fin": "Los Silos",
+   "distanciaKm": 11.3,
+   "alturaMin": 105,
+   "alturaMax": 1038,
+   "desnivelPositivo": 677,
+   "desnivelNegativo": 1569,
+   "municipios": [
+    "El Tanque",
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 390
+  },
+  {
+   "id": "pr-tf-59",
+   "matricula": "PR-TF 59",
+   "nombre": "Las Portelas - Masca",
+   "modalidad": "Lineal",
+   "inicio": "Las Portelas",
+   "fin": "El Turrón (Masca)",
+   "distanciaKm": 3.65,
+   "alturaMin": 656,
+   "alturaMax": 911,
+   "desnivelPositivo": 393,
+   "desnivelNegativo": 426,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 145
+  },
+  {
+   "id": "pr-tf-83-1",
+   "matricula": "PR-TF 83.1",
+   "nombre": "Las Vegas - Los Escurriales",
+   "modalidad": "Derivación",
+   "inicio": "Las Vegas",
+   "fin": "Los Escurriales (Pista Madre del Agua(",
+   "distanciaKm": 8.62,
+   "alturaMin": 648,
+   "alturaMax": 1685,
+   "desnivelPositivo": 1158,
+   "desnivelNegativo": 123,
+   "municipios": [
+    "Granadilla de Abona"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 310
+  },
+  {
+   "id": "pnt-40",
+   "matricula": "PNT-40",
+   "nombre": "Llano de Ucanca - Boca Tauce",
+   "modalidad": "Lineal",
+   "inicio": "Mirador del Llano de Ucanca",
+   "fin": "Boca de Tauce",
+   "distanciaKm": 4.83,
+   "alturaMin": 2006,
+   "alturaMax": 2037,
+   "desnivelPositivo": 75,
+   "desnivelNegativo": 57,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 90
+  },
+  {
+   "id": "sl-tf-299",
+   "matricula": "SL-TF 299",
+   "nombre": "Lomo Centeno",
+   "modalidad": "Lineal",
+   "inicio": "Las Lagunetas (carretera TF-24, Pk 16)",
+   "fin": "Plaza de la Iglesia de San José (Barranco Hondo)",
+   "distanciaKm": 5.45,
+   "alturaMin": 425,
+   "alturaMax": 1412,
+   "desnivelPositivo": 1063,
+   "desnivelNegativo": 76,
+   "municipios": [
+    "Candelaria"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido de Las Lagunetas"
+   ],
+   "zona": "Las Lagunetas",
+   "tiempoEstimadoMin": 245
+  },
+  {
+   "id": "pnt-22",
+   "matricula": "PNT-22",
+   "nombre": "Lomo Hurtado",
+   "modalidad": "Lineal",
+   "inicio": "En el cruce con los senderos nº 1 La Fortaleza y nº 25 Recibo Quemado",
+   "fin": "Sendero nº 6 en la zona de la Montaña de Los Conejos",
+   "distanciaKm": 5.11,
+   "alturaMin": 2054,
+   "alturaMax": 2480,
+   "desnivelPositivo": 62,
+   "desnivelNegativo": 466,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 120
+  },
+  {
+   "id": "pr-tf-51-1",
+   "matricula": "PR-TF 51.1",
+   "nombre": "Los Carrizales",
+   "modalidad": "Lineal",
+   "inicio": "Los Carrizales",
+   "fin": "Sendero PR-TF-51 San José de Los Llanos",
+   "distanciaKm": 2.08,
+   "alturaMin": 419,
+   "alturaMax": 886,
+   "desnivelPositivo": 518,
+   "desnivelNegativo": 51,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 115
+  },
+  {
+   "id": "pr-tf-43-2",
+   "matricula": "PR-TF 43.2",
+   "nombre": "Los Partidos de Franquis - Montaña Chinyero",
+   "modalidad": "Derivación",
+   "inicio": "Pino Loro junto a pista Partidos de Franquis",
+   "fin": "Chinyero",
+   "distanciaKm": 4.85,
+   "alturaMin": 1134,
+   "alturaMax": 1428,
+   "desnivelPositivo": 350,
+   "desnivelNegativo": 59,
+   "municipios": [
+    "El Tanque",
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno",
+    "Reserva Natural Especial Chinyero"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 130
+  },
+  {
+   "id": "pnt-23",
+   "matricula": "PNT-23",
+   "nombre": "Los Regatones Negros",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 3 junto a la Cascada de lava de Los Roques de García",
+   "fin": "Sendero nº 9 en la Degollada de Pico Viejo",
+   "distanciaKm": 5.41,
+   "alturaMin": 2175,
+   "alturaMax": 3046,
+   "desnivelPositivo": 1025,
+   "desnivelNegativo": 153,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 245
+  },
+  {
+   "id": "pnt-30",
+   "matricula": "PNT-30",
+   "nombre": "Los Valles",
+   "modalidad": "Lineal",
+   "inicio": "PK 38,5 de la carretera TF-21 en aparcamiento de Minas de San José",
+   "fin": "Sendero nº 4 (Cañada de Las Pilas en la zona de Risco Verde) Sendero nº 4 Cañada de Las Pilas en la zona de Risco Verde",
+   "distanciaKm": 4.86,
+   "alturaMin": 2049,
+   "alturaMax": 2297,
+   "desnivelPositivo": 107,
+   "desnivelNegativo": 348,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 115
+  },
+  {
+   "id": "pnt-19",
+   "matricula": "PNT-19",
+   "nombre": "Majúa",
+   "modalidad": "Lineal",
+   "inicio": "PK 43, 3 de la carretera TF-21",
+   "fin": "Parador de Las Cañadas",
+   "distanciaKm": 4.18,
+   "alturaMin": 2148,
+   "alturaMax": 2295,
+   "desnivelPositivo": 20,
+   "desnivelNegativo": 166,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 80
+  },
+  {
+   "id": "pr-tf-04-1",
+   "matricula": "PR-TF 04.1",
+   "nombre": "Mirador de Amogoje - Almáciga",
+   "modalidad": "Derivación",
+   "inicio": "Mirador Amogoje",
+   "fin": "Playa del Roque de Las Bodegas",
+   "distanciaKm": 2.67,
+   "alturaMin": 75,
+   "alturaMax": 454,
+   "desnivelPositivo": 90,
+   "desnivelNegativo": 465,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 90
+  },
+  {
+   "id": "pnt-11",
+   "matricula": "PNT-11",
+   "nombre": "Mirador de la Fortaleza",
+   "modalidad": "Lineal",
+   "inicio": "La Rambleta",
+   "fin": "Mirador de La Fortaleza",
+   "distanciaKm": 0.58,
+   "alturaMin": 3535,
+   "alturaMax": 3555,
+   "desnivelPositivo": 39,
+   "desnivelNegativo": 42,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "pr-tf-43-6",
+   "matricula": "PR-TF 43.6",
+   "nombre": "Mirador de Los Poleos - Chinyero",
+   "modalidad": "Derivación",
+   "inicio": "Mirador de Los Poleos, Carretera Chío - Boca Tauce (TF-38), km 15,6",
+   "fin": "Sendero PR TF 43 Garachico – Chinyero, a la altura de la Pista Montaña de la Cruz",
+   "distanciaKm": 1.3,
+   "alturaMin": 1437,
+   "alturaMax": 1471,
+   "desnivelPositivo": 54,
+   "desnivelNegativo": 20,
+   "municipios": [
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal",
+    "Reserva Natural Especial del Chinyero"
+   ],
+   "zona": "Chinyero",
+   "tiempoEstimadoMin": 30
+  },
+  {
+   "id": "pnt-07",
+   "matricula": "PNT-07",
+   "nombre": "Montaña Blanca - La Rambleta (estación superior del teleférico)",
+   "modalidad": "Lineal",
+   "inicio": "Km 40,2 de la carretera TF-21",
+   "fin": "Sendero nº 11 Mirador de La Fortaleza",
+   "distanciaKm": 8.29,
+   "alturaMin": 2348,
+   "alturaMax": 3536,
+   "desnivelPositivo": 1309,
+   "desnivelNegativo": 122,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 330
+  },
+  {
+   "id": "pnt-06",
+   "matricula": "PNT-06",
+   "nombre": "Montaña de los Tomillos",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 1 La Fortaleza",
+   "fin": "Sendero nº 7 Montaña Blanca - La Rambleta",
+   "distanciaKm": 5.12,
+   "alturaMin": 2059,
+   "alturaMax": 2532,
+   "desnivelPositivo": 490,
+   "desnivelNegativo": 16,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 150
+  },
+  {
+   "id": "sl-tf-902",
+   "matricula": "SL-TF 902",
+   "nombre": "Montaña Grande - Puertito de Güímar (Camino Samarines)",
+   "modalidad": "Lineal",
+   "inicio": "Montaña Grande",
+   "fin": "Puertito de Güímar",
+   "distanciaKm": 1.77,
+   "alturaMin": 7,
+   "alturaMax": 116,
+   "desnivelPositivo": 5,
+   "desnivelNegativo": 114,
+   "municipios": [
+    "Güímar"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial del Malpaís de Güímar"
+   ],
+   "zona": "Malpaís de Güímar",
+   "tiempoEstimadoMin": 35
+  },
+  {
+   "id": "pnt-34",
+   "matricula": "PNT-34",
+   "nombre": "Montaña Limón",
+   "modalidad": "Lineal",
+   "inicio": "Donde el Sendero nº 21 abandona la pista para subir hacia El Mal Abrigo y Yegüa Blanca",
+   "fin": "Límite del parque nacional, ladera norte de Montaña Limón",
+   "distanciaKm": 1.26,
+   "alturaMin": 1999,
+   "alturaMax": 2097,
+   "desnivelPositivo": 1,
+   "desnivelNegativo": 99,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 25
+  },
+  {
+   "id": "pnt-33",
+   "matricula": "PNT-33",
+   "nombre": "Montaña Negra",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 1 cerca de La Cuesta de La Fortaleza",
+   "fin": "Sendero nº 22 sobre el Llano de Las Brujas",
+   "distanciaKm": 3.17,
+   "alturaMin": 1984,
+   "alturaMax": 2132,
+   "desnivelPositivo": 204,
+   "desnivelNegativo": 92,
+   "municipios": [
+    "La Guancha",
+    "La Orotava",
+    "San Juan de la Rambla"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 85
+  },
+  {
+   "id": "pnt-27",
+   "matricula": "PNT-27",
+   "nombre": "Montaña Rajada",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 7 (en la bifurcación de pistas de montaña)",
+   "fin": "Sendero nº 6 entre Montaña de los Conejos y Montaña de los Tomillos",
+   "distanciaKm": 2.14,
+   "alturaMin": 2313,
+   "alturaMax": 2412,
+   "desnivelPositivo": 37,
+   "desnivelNegativo": 132,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 50
+  },
+  {
+   "id": "pr-tf-52-1",
+   "matricula": "PR-TF 52.1",
+   "nombre": "Monte del Agua. Ramal Las Huertas",
+   "modalidad": "Lineal",
+   "inicio": "Pista Monte del Agua",
+   "fin": "El Palmar",
+   "distanciaKm": 2.94,
+   "alturaMin": 508,
+   "alturaMax": 788,
+   "desnivelPositivo": 95,
+   "desnivelNegativo": 374,
+   "municipios": [
+    "Buenavista del Norte",
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 85
+  },
+  {
+   "id": "pr-tf-52-2",
+   "matricula": "PR-TF 52.2",
+   "nombre": "Monte del Agua. Ramal Las Lagunetas",
+   "modalidad": "Lineal",
+   "inicio": "Pista Monte del Agua",
+   "fin": "El Palmar",
+   "distanciaKm": 2.49,
+   "alturaMin": 510,
+   "alturaMax": 748,
+   "desnivelPositivo": 12,
+   "desnivelNegativo": 250,
+   "municipios": [
+    "Buenavista del Norte"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 60
+  },
+  {
+   "id": "pista-de-las-hiedras",
+   "matricula": "",
+   "nombre": "Pista de Las Hiedras",
+   "modalidad": "Lineal",
+   "inicio": "Cruce del Moquinal",
+   "fin": "Casas del Río",
+   "distanciaKm": 4.44,
+   "alturaMin": 820,
+   "alturaMax": 858,
+   "desnivelPositivo": 190,
+   "desnivelNegativo": 199,
+   "municipios": [
+    "La Laguna"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 110
+  },
+  {
+   "id": "pr-tf-41",
+   "matricula": "PR-TF 41",
+   "nombre": "Playa del Socorro - Pico Teide (Ruta 0.4.0)",
+   "modalidad": "Lineal",
+   "inicio": "Playa del Socorro",
+   "fin": "La Rambleta",
+   "distanciaKm": 27.23,
+   "alturaMin": 14,
+   "alturaMax": 3555,
+   "desnivelPositivo": 3862,
+   "desnivelNegativo": 333,
+   "municipios": [
+    "La Orotava",
+    "Los Realejos",
+    "San Juan de la Rambla"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Paisaje Protegido Campeches, Tigaiga y Ruiz",
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 1015
+  },
+  {
+   "id": "pnt-24",
+   "matricula": "PNT-24",
+   "nombre": "Portillo Alto",
+   "modalidad": "Lineal",
+   "inicio": "El Portillo Alto (PK 33,1 de la carretera TF-21)",
+   "fin": "Sendero nº 1 en la zona del Roque del Peral",
+   "distanciaKm": 1.47,
+   "alturaMin": 2066,
+   "alturaMax": 2127,
+   "desnivelPositivo": 22,
+   "desnivelNegativo": 82,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 30
+  },
+  {
+   "id": "pr-tf-70-7",
+   "matricula": "PR-TF 70.7",
+   "nombre": "Ramal a Aripe",
+   "modalidad": "Derivación",
+   "inicio": "Camino Nuevo, nº 5, Aripe",
+   "fin": "Cruce de la Calle Barranco con el Sendero PR TF 70 Guía – Tágara – Boca Tauce",
+   "distanciaKm": 0.37,
+   "alturaMin": 730,
+   "alturaMax": 741,
+   "desnivelPositivo": 20,
+   "desnivelNegativo": 16,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "pr-tf-86-1",
+   "matricula": "PR-TF 86.1",
+   "nombre": "Ramal a Casa Forestal",
+   "modalidad": "Lineal",
+   "inicio": "PR TF 86",
+   "fin": "Casa Forestal",
+   "distanciaKm": 0.48,
+   "alturaMin": 1502,
+   "alturaMax": 1565,
+   "desnivelPositivo": 70,
+   "desnivelNegativo": 7,
+   "municipios": [
+    "Arico"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "pr-tf-86-2",
+   "matricula": "PR-TF 86.2",
+   "nombre": "Ramal a la zona de acampada Fuente del Llano",
+   "modalidad": "Derivación",
+   "inicio": "Sendero PR-TF-86 Villa de Arico - Cumbre de Arico",
+   "fin": "Zona de acampada de Fuente del Llano",
+   "distanciaKm": 0.65,
+   "alturaMin": 1752,
+   "alturaMax": 1779,
+   "desnivelPositivo": 44,
+   "desnivelNegativo": 24,
+   "municipios": [
+    "Arico"
+   ],
+   "espaciosNaturales": [
+    "Parque Natural de Corona Forestal"
+   ],
+   "zona": "Corona Forestal",
+   "tiempoEstimadoMin": 20
+  },
+  {
+   "id": "pnt-07-1",
+   "matricula": "PNT-07.1",
+   "nombre": "Ramal al Alto de Montaña Blanca",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 7 Montaña Blanca - La Rambleta (antiguo puesto de mulas)",
+   "fin": "Sendero nº 7 Montaña Blanca - La Rambleta (antiguo puesto de mulas)",
+   "distanciaKm": 1.45,
+   "alturaMin": 2720,
+   "alturaMax": 2740,
+   "desnivelPositivo": 34,
+   "desnivelNegativo": 34,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 30
+  },
+  {
+   "id": "pnt-36-1",
+   "matricula": "PNT-36.1",
+   "nombre": "Ramal Alto de La Fortaleza",
+   "modalidad": "Derivación",
+   "inicio": "Sendero nº 36 Alto de la Forlaleza",
+   "fin": "Mirador de La Abejera y Pico Cabras",
+   "distanciaKm": 0.2,
+   "alturaMin": 2124,
+   "alturaMax": 2130,
+   "desnivelPositivo": 1,
+   "desnivelNegativo": 7,
+   "municipios": [
+    "San Juan de la Rambla"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 5
+  },
+  {
+   "id": "pnt-13-1",
+   "matricula": "PNT-13.1",
+   "nombre": "Ramal Alto de Sámara",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 13 Sámara, junto a Montaña Sámara",
+   "fin": "En lo alto de Montaña Sámara",
+   "distanciaKm": 0.26,
+   "alturaMin": 1898,
+   "alturaMax": 1936,
+   "desnivelPositivo": 44,
+   "desnivelNegativo": 7,
+   "municipios": [
+    "Guía de Isora"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "pnt-24-1",
+   "matricula": "PNT-24.1",
+   "nombre": "Ramal conexión Portillo Alto - Jardín Botánico de El Portillo",
+   "modalidad": "Enlace",
+   "inicio": "Sendero PNT-24 Portillo Alto",
+   "fin": "Sendero PNT-01 La Fortaleza",
+   "distanciaKm": 0.5,
+   "alturaMin": 2056,
+   "alturaMax": 2094,
+   "desnivelPositivo": 4,
+   "desnivelNegativo": 40,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "pnt-28-1",
+   "matricula": "PNT-28.1",
+   "nombre": "Ramal de Chafarí",
+   "modalidad": "Derivación",
+   "inicio": "Boca Tauce",
+   "fin": "Sendero nº 28",
+   "distanciaKm": 0.45,
+   "alturaMin": 2040,
+   "alturaMax": 2054,
+   "desnivelPositivo": 1,
+   "desnivelNegativo": 15,
+   "municipios": [
+    "Guía de Isora",
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "pnt-31-2",
+   "matricula": "PNT-31.2",
+   "nombre": "Ramal Degollada del Sombrero de Chasna",
+   "modalidad": "Derivación",
+   "inicio": "Sendero nº 31 Cumbres de Ucanca",
+   "fin": "Sendero nº 31 Cumbres de Ucanca",
+   "distanciaKm": 1.05,
+   "alturaMin": 2273,
+   "alturaMax": 2406,
+   "desnivelPositivo": 141,
+   "desnivelNegativo": 22,
+   "municipios": [
+    "Vilaflor"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 40
+  },
+  {
+   "id": "pnt-31-1",
+   "matricula": "PNT-31.1",
+   "nombre": "Ramal del Lomo Los Pegueros",
+   "modalidad": "Derivación",
+   "inicio": "Sendero nº 31 Cumbres de Ucanca",
+   "fin": "Lomo de Los Pegueros",
+   "distanciaKm": 0.4,
+   "alturaMin": 2245,
+   "alturaMax": 2281,
+   "desnivelPositivo": 9,
+   "desnivelNegativo": 45,
+   "municipios": [
+    "Vilaflor"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 10
+  },
+  {
+   "id": "pnt-04-1",
+   "matricula": "PNT-04.1",
+   "nombre": "Ramal Portillo Alto",
+   "modalidad": "Derivación",
+   "inicio": "Sendero nº 4 Siete Cañadas",
+   "fin": "Caserio del Portillo Alto (PK 33,1 de la carretera TF-21)",
+   "distanciaKm": 0.58,
+   "alturaMin": 2098,
+   "alturaMax": 2131,
+   "desnivelPositivo": 44,
+   "desnivelNegativo": 11,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 15
+  },
+  {
+   "id": "rambla-de-castro",
+   "matricula": "",
+   "nombre": "Rambla de Castro",
+   "modalidad": "Lineal",
+   "inicio": "Mirador El Burgado, Camino del Burgado, 4, Los Realejos",
+   "fin": "Urbanización Rambla del Mar, bajo el Mirador de San Pedro, Los Realejos",
+   "distanciaKm": 4.21,
+   "alturaMin": 45,
+   "alturaMax": 147,
+   "desnivelPositivo": 312,
+   "desnivelNegativo": 232,
+   "municipios": [
+    "Los Realejos"
+   ],
+   "espaciosNaturales": [
+    "Paisaje Protegido de Rambla de Castro"
+   ],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 125
+  },
+  {
+   "id": "pnt-25",
+   "matricula": "PNT-25",
+   "nombre": "Recibo Quemado",
+   "modalidad": "Lineal",
+   "inicio": "PK 29,7 de la carretera TF-21 (El Recibo Quemado)",
+   "fin": "Cruce con los senderos nº 1 La Fortaleza y nº 22 Lomo Hurtado",
+   "distanciaKm": 1.76,
+   "alturaMin": 1898,
+   "alturaMax": 2076,
+   "desnivelPositivo": 186,
+   "desnivelNegativo": 10,
+   "municipios": [
+    "La Orotava",
+    "Los Realejos"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 55
+  },
+  {
+   "id": "pr-tf-06-2",
+   "matricula": "PR-TF 06.2",
+   "nombre": "Roque de Las Bodegas - Almáciga - Benijo - El Draguillo",
+   "modalidad": "Variante",
+   "inicio": "Playa de Roque de Las Bodegas",
+   "fin": "El Draguillo",
+   "distanciaKm": 4.44,
+   "alturaMin": 3,
+   "alturaMax": 183,
+   "desnivelPositivo": 365,
+   "desnivelNegativo": 193,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural de Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 135
+  },
+  {
+   "id": "sl-tf-292",
+   "matricula": "SL-TF 292",
+   "nombre": "Samarines",
+   "modalidad": "Lineal",
+   "inicio": "Plaza de la Patrona de Canarias (Candelaria)",
+   "fin": "Plaza de Playa de la Viuda",
+   "distanciaKm": 2.15,
+   "alturaMin": 1,
+   "alturaMax": 38,
+   "desnivelPositivo": 172,
+   "desnivelNegativo": 177,
+   "municipios": [
+    "Candelaria"
+   ],
+   "espaciosNaturales": [],
+   "zona": "Otras",
+   "tiempoEstimadoMin": 70
+  },
+  {
+   "id": "pr-tf-43-1",
+   "matricula": "PR-TF 43.1",
+   "nombre": "San José de Los Llanos - Montaña Chinyero",
+   "modalidad": "Derivación",
+   "inicio": "San José de los Llanos",
+   "fin": "Chinyero",
+   "distanciaKm": 4.47,
+   "alturaMin": 1106,
+   "alturaMax": 1389,
+   "desnivelPositivo": 327,
+   "desnivelNegativo": 43,
+   "municipios": [
+    "El Tanque"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial Chinyero"
+   ],
+   "zona": "Chinyero",
+   "tiempoEstimadoMin": 120
+  },
+  {
+   "id": "pr-tf-51",
+   "matricula": "PR-TF 51",
+   "nombre": "San José de Los Llanos - Punta de Teno",
+   "modalidad": "Lineal",
+   "inicio": "San José de Los Llanos",
+   "fin": "Punta de Teno",
+   "distanciaKm": 22.6,
+   "alturaMin": 85,
+   "alturaMax": 1237,
+   "desnivelPositivo": 933,
+   "desnivelNegativo": 1939,
+   "municipios": [
+    "Buenavista del Norte",
+    "El Tanque",
+    "Los Silos",
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno",
+    "Reserva Natural Especial Chinyero"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 625
+  },
+  {
+   "id": "pnt-16",
+   "matricula": "PNT-16",
+   "nombre": "Sanatorio",
+   "modalidad": "Lineal",
+   "inicio": "Km 43.3 de la carretera TF-21",
+   "fin": "Sendero nº 4 Siete Cañadas",
+   "distanciaKm": 4.58,
+   "alturaMin": 2197,
+   "alturaMax": 2295,
+   "desnivelPositivo": 64,
+   "desnivelNegativo": 155,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 90
+  },
+  {
+   "id": "pr-tf-43-3",
+   "matricula": "PR-TF 43.3",
+   "nombre": "Santiago del Teide - Montaña Chinyero",
+   "modalidad": "Derivación",
+   "inicio": "Santiago del Teide",
+   "fin": "Chinyero",
+   "distanciaKm": 7.48,
+   "alturaMin": 928,
+   "alturaMax": 1425,
+   "desnivelPositivo": 584,
+   "desnivelNegativo": 90,
+   "municipios": [
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [
+    "Reserva Natural Especial Chinyero"
+   ],
+   "zona": "Chinyero",
+   "tiempoEstimadoMin": 205
+  },
+  {
+   "id": "pr-tf-65",
+   "matricula": "PR-TF 65",
+   "nombre": "Santiago del Teide - Puerto Santiago",
+   "modalidad": "Lineal",
+   "inicio": "Santiago del Teide",
+   "fin": "Cruce Puerto Santiago",
+   "distanciaKm": 8.15,
+   "alturaMin": 145,
+   "alturaMax": 930,
+   "desnivelPositivo": 97,
+   "desnivelNegativo": 882,
+   "municipios": [
+    "Santiago del Teide"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural de Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 205
+  },
+  {
+   "id": "pnt-04",
+   "matricula": "PNT-04",
+   "nombre": "Siete Cañadas",
+   "modalidad": "Lineal",
+   "inicio": "Centro de Visitantes del Portillo",
+   "fin": "Centro de Visitantes de Cañada Blanca",
+   "distanciaKm": 16.39,
+   "alturaMin": 2045,
+   "alturaMax": 2212,
+   "desnivelPositivo": 412,
+   "desnivelNegativo": 319,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide",
+    "Parque Natural Corona Forestal"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 330
+  },
+  {
+   "id": "pr-tf-02",
+   "matricula": "PR-TF 02",
+   "nombre": "Taborno - Pico del Inglés - Valleseco",
+   "modalidad": "Lineal",
+   "inicio": "Taborno",
+   "fin": "Valleseco",
+   "distanciaKm": 10.05,
+   "alturaMin": 106,
+   "alturaMax": 1017,
+   "desnivelPositivo": 675,
+   "desnivelNegativo": 1198,
+   "municipios": [
+    "Santa Cruz de Tenerife"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Anaga"
+   ],
+   "zona": "Anaga",
+   "tiempoEstimadoMin": 340
+  },
+  {
+   "id": "pr-tf-55",
+   "matricula": "PR-TF 55",
+   "nombre": "Talavera",
+   "modalidad": "Lineal",
+   "inicio": "Los Silos",
+   "fin": "El Palmar",
+   "distanciaKm": 5.1,
+   "alturaMin": 169,
+   "alturaMax": 776,
+   "desnivelPositivo": 702,
+   "desnivelNegativo": 362,
+   "municipios": [
+    "Buenavista del Norte",
+    "Los Silos"
+   ],
+   "espaciosNaturales": [
+    "Parque Rural Teno"
+   ],
+   "zona": "Teno",
+   "tiempoEstimadoMin": 210
+  },
+  {
+   "id": "pnt-09",
+   "matricula": "PNT-09",
+   "nombre": "Teide - Pico Viejo - Mirador de Las Narices del Teide",
+   "modalidad": "Lineal",
+   "inicio": "Mirador de Pico Viejo",
+   "fin": "Mirador de Narices del Teide (PK 3,2 carretera TF-38)",
+   "distanciaKm": 9.61,
+   "alturaMin": 2048,
+   "alturaMax": 3499,
+   "desnivelPositivo": 192,
+   "desnivelNegativo": 1605,
+   "municipios": [
+    "Guía de Isora",
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 295
+  },
+  {
+   "id": "pnt-39",
+   "matricula": "PNT-39",
+   "nombre": "Teleférico - Montaña Blanca - Minas de San José",
+   "modalidad": "Lineal",
+   "inicio": "Acceso a Sendero 16 Sanatorio (frente al Teleférico",
+   "fin": "Minas de San José",
+   "distanciaKm": 7.04,
+   "alturaMin": 2213,
+   "alturaMax": 2365,
+   "desnivelPositivo": 392,
+   "desnivelNegativo": 409,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 195
+  },
+  {
+   "id": "pnt-10",
+   "matricula": "PNT-10",
+   "nombre": "Telesforo Bravo",
+   "modalidad": "Lineal",
+   "inicio": "La Rambleta",
+   "fin": "Pico del Teide",
+   "distanciaKm": 0.66,
+   "alturaMin": 3542,
+   "alturaMax": 3715,
+   "desnivelPositivo": 183,
+   "desnivelNegativo": 11,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Monumento Natural El Teide",
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 40
+  },
+  {
+   "id": "pnt-26",
+   "matricula": "PNT-26",
+   "nombre": "Ucanca",
+   "modalidad": "Lineal",
+   "inicio": "Sendero nº 3 junto al Roque La Catedral",
+   "fin": "Mirador de Ucanca (carretera TF-21)",
+   "distanciaKm": 1.79,
+   "alturaMin": 2012,
+   "alturaMax": 2023,
+   "desnivelPositivo": 20,
+   "desnivelNegativo": 22,
+   "municipios": [
+    "La Orotava"
+   ],
+   "espaciosNaturales": [
+    "Parque Nacional El Teide"
+   ],
+   "zona": "Teide",
+   "tiempoEstimadoMin": 30
+  }
+ ]
+}
