@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { TENERIFE_ON } from "@/data/permisos";
+import Mapa from "@/components/Mapa";
+import { leerTrazado } from "@/lib/trazados";
 import {
   SENDEROS,
   buscarPorId,
@@ -31,6 +33,11 @@ export default async function FichaSendero({ params }: Props) {
   const permiso = permisoDe(s.id);
   const altaMontana = esAltaMontana(s.id);
   const mismoInicioFin = s.inicio && s.inicio === s.fin;
+  const trazado = leerTrazado(s.id);
+  const inicio = trazado?.[0];
+  const comoLlegar = inicio
+    ? `https://www.google.com/maps/dir/?api=1&destination=${inicio[0]},${inicio[1]}`
+    : undefined;
 
   return (
     <>
@@ -59,6 +66,22 @@ export default async function FichaSendero({ params }: Props) {
           <span>↓ {s.desnivelNegativo} m</span>
         </div>
       </div>
+
+      {trazado && (
+        <>
+          <Mapa puntos={trazado} nombre={s.nombre} circular={s.modalidad === "Circular"} />
+          <div className="acciones">
+            {comoLlegar && (
+              <a className="boton" href={comoLlegar} target="_blank" rel="noopener noreferrer">
+                🚗 Cómo llegar al inicio
+              </a>
+            )}
+            <a className="boton secundario" href={`/sendero/${s.id}/gpx`} download={`${s.id}.gpx`}>
+              ⬇ Descargar GPX
+            </a>
+          </div>
+        </>
+      )}
 
       {permiso && (
         <div className="aviso" role="note">
@@ -132,7 +155,8 @@ export default async function FichaSendero({ params }: Props) {
       </div>
 
       <p className="pie">
-        Tiempo calculado a 4 km/h más el desnivel; es orientativo. Datos: Cabildo Insular de Tenerife (CC BY 4.0).
+        Tiempo calculado a 4 km/h más el desnivel; es orientativo. El trazado está simplificado (precisión ≈ 10 m):
+        úsalo como guía y sigue siempre la señalización. Datos: Cabildo Insular de Tenerife (CC BY 4.0).
       </p>
     </>
   );

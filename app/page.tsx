@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ListaSenderos from "@/components/ListaSenderos";
 import { FECHA_DATOS, SENDEROS } from "@/lib/senderos";
 
@@ -6,6 +7,11 @@ export default function Inicio() {
     <>
       <h1>Senderos de Tenerife</h1>
       <p className="subtitulo">{SENDEROS.length} senderos señalizados de la red del Cabildo</p>
+      <p>
+        <Link href="/mapa" className="boton">
+          🗺 Ver en mapa
+        </Link>
+      </p>
 
       <ListaSenderos />
 

@@ -134,6 +134,34 @@ h2 { font-size: 1.1rem; margin: 24px 0 8px; }
   margin-top: 6px;
 }
 
+.boton.secundario { background: transparent; color: var(--acento); border: 1.5px solid var(--acento); }
+.acciones { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+
+.mapa {
+  height: 320px;
+  border-radius: var(--radio);
+  border: 1px solid var(--borde);
+  margin: 12px 0 0;
+  overflow: hidden;
+  z-index: 0;
+}
+.mapa-general { height: 70vh; min-height: 380px; }
+.leaflet-popup-content a { font-weight: 600; }
+
+.leyenda {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 0.8rem;
+  color: var(--suave);
+}
+.leyenda li { display: flex; align-items: center; gap: 6px; }
+.leyenda span { width: 18px; height: 4px; border-radius: 2px; display: inline-block; }
+.leyenda span.discontinua { background: repeating-linear-gradient(90deg, var(--suave) 0 5px, transparent 5px 9px); }
+
 dl.detalle { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; }
 dl.detalle dt { color: var(--suave); }
 dl.detalle dd { margin: 0; }

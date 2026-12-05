@@ -15,14 +15,25 @@ npm test             # vitest
 
 ## Actualizar los datos (una vez al mes)
 
-1. Descarga el CSV oficial «Itinerarios de la isla de Tenerife» desde
-   [datos.tenerife.es](https://datos.tenerife.es) y guárdalo como `raw/itinerarios.csv`.
-2. Ejecuta `npm run datos`. Se regenera `data/senderos.json`.
-3. Si el script avisa de «permisos sin sendero», revisa los ids en `data/permisos.ts`.
+1. Descarga el CSV y el GeoJSON oficiales «Itinerarios de la isla de Tenerife» desde
+   [datos.tenerife.es](https://datos.tenerife.es) y guárdalos como `raw/itinerarios.csv`
+   y `raw/itinerarios.geojson`.
+2. Ejecuta `npm run datos`. Se regeneran `data/senderos.json`, `data/trazados/*.json`
+   (un trazado por sendero, aligerado a ~10 m) y `data/trazados-general.json` (~40 m).
+3. Si el script avisa de «permisos sin sendero» o «sin trazado», revísalo antes de publicar.
 
-> El GeoJSON del mismo conjunto tiene los valores desplazados respecto a los nombres
-> de campo a partir de la cuarta columna. Por eso los atributos se toman **solo del CSV**.
-> El GeoJSON se usará únicamente para el trazado del mapa (fase siguiente).
+> El GeoJSON tiene los valores desplazados respecto a los nombres de campo a partir de
+> la cuarta columna. Los atributos se toman **solo del CSV**; del GeoJSON se usan la
+> matrícula y el nombre (que sí están bien) para cruzarlos, y la geometría.
+> El GeoJSON (14 MB) no se versiona.
+
+## Mapas
+
+- Ficha: trazado con inicio/fin, botón «Cómo llegar al inicio» (Google Maps) y descarga GPX
+  (`/sendero/<id>/gpx`).
+- `/mapa`: todos los senderos coloreados por zona; los que exigen permiso, en discontinua.
+- Cartografía: topográfico del IGN por defecto y OpenStreetMap como alternativa. Si el IGN
+  no responde, la app cambia sola a OpenStreetMap.
 
 ## Permisos y estado
 
